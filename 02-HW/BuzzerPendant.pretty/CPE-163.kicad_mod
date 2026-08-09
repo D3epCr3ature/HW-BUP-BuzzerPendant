@@ -1,0 +1,137 @@
+(footprint "CPE-163"
+	(version 20241229)
+	(generator "pcbnew")
+	(generator_version "9.0")
+	(layer "F.Cu")
+	(descr "CPE-163")
+	(tags "Loudspeaker or Buzzer")
+	(property "Reference" "REF**"
+		(at 0 -0.01 0)
+		(layer "F.SilkS")
+		(uuid "ac378c48-3a2e-4f7b-b7ba-fe34c3dd1d15")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.254)
+			)
+		)
+	)
+	(property "Value" "CPE-163"
+		(at 0 0 0)
+		(layer "F.SilkS")
+		(hide yes)
+		(uuid "1acd80cc-f1d2-42aa-801a-eedf19667d26")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.254)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "fe51ef81-4b8e-40c5-b1cc-2fb0ac9ce20f")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "5de0c614-0b0d-4789-9c92-4f8dc08c4c1e")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr smd)
+	(fp_circle
+		(center 0 -0.01)
+		(end 6.5 -0.01)
+		(stroke
+			(width 0.2)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.SilkS")
+		(uuid "11308412-6ac0-4879-afec-719f1fb3b7ef")
+	)
+	(fp_rect
+		(start -7 -7.01)
+		(end 7 8.49)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+		(uuid "08fe400b-e7d2-4b66-bb19-81e821d7a016")
+	)
+	(fp_circle
+		(center 0 -0.01)
+		(end 6.5 -0.01)
+		(stroke
+			(width 0.2)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.Fab")
+		(uuid "11014b1d-d8b7-47e0-b262-82707c778abb")
+	)
+	(fp_text user "+"
+		(at -4.94 5.48 180)
+		(unlocked yes)
+		(layer "F.SilkS")
+		(uuid "d69d4e50-b2ca-4120-8508-2914c82e3f76")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.1)
+			)
+			(justify left bottom)
+		)
+	)
+	(fp_text user "${REFERENCE}"
+		(at 0 -0.01 0)
+		(layer "F.Fab")
+		(uuid "b759a4ef-f12e-4ddf-b8c0-97ee7e429b1d")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.254)
+			)
+		)
+	)
+	(pad "1" smd rect
+		(at -4.2 7.49 90)
+		(size 1.35 4)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "c2f0cba9-70f7-49bf-8d54-24bd691b9a22")
+	)
+	(pad "2" smd rect
+		(at 4.2 7.49 90)
+		(size 1.35 4)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "628101be-6ccd-4d2b-87cf-b42693990a1e")
+	)
+	(embedded_fonts no)
+	(model "${KIPRJMOD}/BuzzerPendant.3dshapes/CPE-163.step"
+		(offset
+			(xyz 0 0 1.25)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz -0 -0 -0)
+		)
+	)
+)

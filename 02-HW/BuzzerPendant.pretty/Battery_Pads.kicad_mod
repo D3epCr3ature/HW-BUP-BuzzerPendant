@@ -1,0 +1,149 @@
+(footprint "Battery_Pads"
+	(version 20241229)
+	(generator "pcbnew")
+	(generator_version "9.0")
+	(layer "F.Cu")
+	(tags "Coin, cell, LR44, A76,  double")
+	(property "Reference" "REF**"
+		(at 0 -5.5 0)
+		(unlocked yes)
+		(layer "F.SilkS")
+		(uuid "d0f90f38-ac23-48e5-87b7-d1d30ac6d032")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.1)
+			)
+		)
+	)
+	(property "Value" "Battery_Pads"
+		(at 0 1 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(uuid "554e3a19-013a-4381-8704-92434c664052")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "a104a9d5-667e-406b-bef2-f8e431744f53")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" "2x LR44/A76 in series"
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "d2ddb966-0f30-4716-8130-272cc15f3272")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr smd)
+	(fp_circle
+		(center -6.7 0)
+		(end -1 0)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.SilkS")
+		(uuid "c8db0620-58c3-45a8-bfa3-95dc841a0b10")
+	)
+	(fp_circle
+		(center 6.7 0)
+		(end 12.4 0)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.SilkS")
+		(uuid "7f084e1a-748c-47bb-a790-f5913aa05afb")
+	)
+	(fp_rect
+		(start -14 -7.01)
+		(end 14 6.99)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+		(uuid "8e272a0b-b4d7-43ad-baa6-0f1a021167d0")
+	)
+	(fp_circle
+		(center -6.7 0)
+		(end -1 0)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.Fab")
+		(uuid "e32f0b7a-8166-4a35-be3b-bb358b6354bb")
+	)
+	(fp_circle
+		(center 6.7 0)
+		(end 12.4 0)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.Fab")
+		(uuid "68024ef8-ec3e-4c43-8c7a-627785ed369c")
+	)
+	(fp_text user "${REFERENCE}"
+		(at 0 2.5 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(uuid "08ee77d8-ad75-4dc5-8964-826d0e34bda0")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(pad "1" smd circle
+		(at -6.7 0)
+		(size 10.5 10.5)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "9dea060e-c439-46ba-94a9-b9ab8e926cbe")
+	)
+	(pad "2" smd circle
+		(at 6.7 0 180)
+		(size 7.5 7.5)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "4911c0d9-ab49-4ab9-a3a0-a013834acc71")
+	)
+	(embedded_fonts no)
+	(model "${KIPRJMOD}/BuzzerPendant.3dshapes/double_lr44.step"
+		(offset
+			(xyz 0 0 2.6)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz -90 -0 -0)
+		)
+	)
+)
