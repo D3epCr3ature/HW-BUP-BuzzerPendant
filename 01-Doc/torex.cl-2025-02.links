@@ -1,0 +1,8 @@
+Reference for symbols, footprints & 3D model  (see title: XCL206 Series Part Numbers):
+- https://product.torexsemi.com/en/series/xcl206
+
+Comps dimension and footprint:
+- https://product.torexsemi.com/files/packages/cl-2025-02-pkg.pdf
+
+Custom footprint more aligned with manufacturer indication in datasheet:
+- https://github.com/aaronw2/Torex_Semi.pretty
