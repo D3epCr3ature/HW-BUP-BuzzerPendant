@@ -35,7 +35,7 @@
 				)
 			)
 			(property "Value" "+3.3V"
-				(at 0 2.286 0)
+				(at 0 3.556 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(effects
@@ -91,7 +91,7 @@
 			(symbol "+3.3V_0_1"
 				(polyline
 					(pts
-						(xy -1.27 1.27) (xy 0 1.27)
+						(xy -1.27 2.54) (xy 0 2.54)
 					)
 					(stroke
 						(width 0)
@@ -103,7 +103,7 @@
 				)
 				(polyline
 					(pts
-						(xy 0 1.27) (xy 1.27 1.27)
+						(xy 0 2.54) (xy 1.27 2.54)
 					)
 					(stroke
 						(width 0)
@@ -115,7 +115,7 @@
 				)
 				(polyline
 					(pts
-						(xy 0 0) (xy 0 1.27)
+						(xy 0 0) (xy 0 2.54)
 					)
 					(stroke
 						(width 0)
@@ -155,7 +155,7 @@
 			(in_pos_files yes)
 			(duplicate_pin_numbers_are_jumpers no)
 			(property "Reference" "U"
-				(at -12.7 7.62 0)
+				(at -22.606 6.35 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(effects
@@ -166,7 +166,7 @@
 				)
 			)
 			(property "Value" "ATtiny402-SS"
-				(at 2.54 -7.874 0)
+				(at 9.652 7.62 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(effects
@@ -188,7 +188,7 @@
 					)
 				)
 			)
-			(property "Datasheet" "http://ww1.microchip.com/downloads/en/DeviceDoc/ATtiny202-402-AVR-MCU-with-Core-Independent-Peripherals_and-picoPower-40001969A.pdf"
+			(property "Datasheet" "https://ww1.microchip.com/downloads/aemDocuments/documents/MCU08/ProductDocuments/DataSheets/ATtiny202-04-402-04-06-Auto-DataSheet-DS40002159A.pdf"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -200,6 +200,28 @@
 				)
 			)
 			(property "Description" "20MHz, 4kB Flash, 256B SRAM, 128B EEPROM, SOIC-8"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Manufacturer" "Microchip"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Mfr PN" "ATTINY402-SSN"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -234,8 +256,8 @@
 			)
 			(symbol "ATtiny402-SS_0_1"
 				(rectangle
-					(start -12.7 6.35)
-					(end 12.7 -6.35)
+					(start -22.86 5.08)
+					(end 22.86 -7.62)
 					(stroke
 						(width 0.254)
 						(type default)
@@ -247,7 +269,7 @@
 			)
 			(symbol "ATtiny402-SS_1_1"
 				(pin power_in line
-					(at -15.24 3.81 0)
+					(at 0 7.62 270)
 					(length 2.54)
 					(name "VCC"
 						(effects
@@ -265,7 +287,7 @@
 					)
 				)
 				(pin bidirectional line
-					(at -15.24 1.27 0)
+					(at 25.4 -2.54 180)
 					(length 2.54)
 					(name "PA6"
 						(effects
@@ -281,9 +303,14 @@
 							)
 						)
 					)
+					(alternate "AIN6" input line)
+					(alternate "AINN0" input line)
+					(alternate "MOSI" output line)
+					(alternate "TxD" output line)
+					(alternate "WO0" output line)
 				)
 				(pin bidirectional line
-					(at -15.24 -1.27 0)
+					(at 25.4 -5.08 180)
 					(length 2.54)
 					(name "PA7"
 						(effects
@@ -299,9 +326,14 @@
 							)
 						)
 					)
+					(alternate "AIN7" input line)
+					(alternate "AINP0" input line)
+					(alternate "MISO" input line)
+					(alternate "RxD" input line)
+					(alternate "WO0" bidirectional line)
 				)
 				(pin bidirectional line
-					(at -15.24 -3.81 0)
+					(at 25.4 2.54 180)
 					(length 2.54)
 					(name "PA1"
 						(effects
@@ -317,9 +349,14 @@
 							)
 						)
 					)
+					(alternate "AIN1" input line)
+					(alternate "MOSI" output line)
+					(alternate "SDA" bidirectional line)
+					(alternate "TxD" output line)
+					(alternate "WO1" output line)
 				)
 				(pin bidirectional line
-					(at 15.24 -3.81 180)
+					(at 25.4 0 180)
 					(length 2.54)
 					(name "PA2"
 						(effects
@@ -335,9 +372,14 @@
 							)
 						)
 					)
+					(alternate "AIN2" input line)
+					(alternate "MISO" input line)
+					(alternate "RxD" input line)
+					(alternate "SCL" bidirectional line)
+					(alternate "WO2" output line)
 				)
 				(pin bidirectional line
-					(at 15.24 -1.27 180)
+					(at -25.4 -2.54 0)
 					(length 2.54)
 					(name "PA0/~{RESET}/UPDI"
 						(effects
@@ -353,9 +395,12 @@
 							)
 						)
 					)
+					(alternate "AIN0" input line)
+					(alternate "XDIR" output line)
+					(alternate "~{SS}" output line)
 				)
-				(pin bidirectional line
-					(at 15.24 1.27 180)
+				(pin passive line
+					(at -25.4 -5.08 0)
 					(length 2.54)
 					(name "PA3/EXTCLK"
 						(effects
@@ -371,9 +416,15 @@
 							)
 						)
 					)
+					(alternate "AC0" output line)
+					(alternate "AIN3" input line)
+					(alternate "SCK" output clock)
+					(alternate "WO0" output line)
+					(alternate "WO3" output line)
+					(alternate "XCK" output line)
 				)
 				(pin power_in line
-					(at 15.24 3.81 180)
+					(at 0 -10.16 90)
 					(length 2.54)
 					(name "GND"
 						(effects
@@ -473,72 +524,6 @@
 				)
 			)
 			(property "Mfr PN" "BC846BR13"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Supplier 1" "Mouser"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Supplier 1 PN" "637-BC846BR13"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Supplier 1 unit price [CHF]" "0.081"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Supplier 2" "Digikey"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Supplier 2 PN" "4878-BC846BR13-ND"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Supplier 2 unit price [CHF]" "0.08"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -702,6 +687,228 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "BuzzerPendant:CR2032-Holder"
+			(pin_names
+				(offset 1.016)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "X"
+				(at 4.064 1.778 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "Coin cell holder (20mm)"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" "BuzzerPendant:BAT_BH-67D-5"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" "https://app.adam-tech.com/products/download/data_sheet/196975/bh-67d-5-data-sheet.pdf"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Battery holder for coin cell CR2032 20mm"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Manufacturer" "Adam Tech"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Mfr PN" "BH-67D-5"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "battery holder coin cell CR2032"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "Connector*:*_1x??_*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "CR2032-Holder_0_1"
+				(polyline
+					(pts
+						(xy -4.4637 1.5942) (xy -3.1937 1.5942)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -3.8343 2.2362) (xy -3.8343 0.9662)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -3.175 0.635) (xy 3.175 0.635)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -3.175 -1.905) (xy 3.175 -1.905)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -1.905 -0.635) (xy 1.905 -0.635)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -1.905 -3.175) (xy 1.905 -3.175)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "CR2032-Holder_1_1"
+				(pin passive line
+					(at 0 2.54 270)
+					(length 1.905)
+					(name "Pin_1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -5.08 90)
+					(length 1.905)
+					(name "Pin_2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "BuzzerPendant:C_100n"
 			(pin_numbers
 				(hide yes)
@@ -841,8 +1048,8 @@
 			)
 			(symbol "C_100n_1_1"
 				(pin passive line
-					(at 0 3.81 270)
-					(length 2.794)
+					(at 0 2.54 270)
+					(length 1.524)
 					(name ""
 						(effects
 							(font
@@ -859,8 +1066,8 @@
 					)
 				)
 				(pin passive line
-					(at 0 -3.81 90)
-					(length 2.794)
+					(at 0 -2.54 90)
+					(length 1.524)
 					(name ""
 						(effects
 							(font
@@ -1018,8 +1225,8 @@
 			)
 			(symbol "C_10u_1_1"
 				(pin passive line
-					(at 0 3.81 270)
-					(length 2.794)
+					(at 0 2.54 270)
+					(length 1.524)
 					(name ""
 						(effects
 							(font
@@ -1036,8 +1243,8 @@
 					)
 				)
 				(pin passive line
-					(at 0 -3.81 90)
-					(length 2.794)
+					(at 0 -2.54 90)
+					(length 1.524)
 					(name ""
 						(effects
 							(font
@@ -1195,8 +1402,8 @@
 			)
 			(symbol "C_4.7u_1_1"
 				(pin passive line
-					(at 0 3.81 270)
-					(length 2.794)
+					(at 0 2.54 270)
+					(length 1.524)
 					(name ""
 						(effects
 							(font
@@ -1213,8 +1420,8 @@
 					)
 				)
 				(pin passive line
-					(at 0 -3.81 90)
-					(length 2.794)
+					(at 0 -2.54 90)
+					(length 1.524)
 					(name ""
 						(effects
 							(font
@@ -1344,8 +1551,8 @@
 					)
 				)
 				(pin passive line
-					(at 5.08 0 180)
-					(length 3.81)
+					(at 2.54 0 180)
+					(length 1.27)
 					(name "Pin_1"
 						(effects
 							(font
@@ -1354,510 +1561,6 @@
 						)
 					)
 					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
-		(symbol "BuzzerPendant:Conn_01x02_Bridge"
-			(pin_names
-				(offset 1.016)
-				(hide yes)
-			)
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(in_pos_files yes)
-			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "J"
-				(at 0 2.54 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Value" "Conn_01x02_Pin"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Footprint" "BuzzerPendant:PinHeader_1x02_P2.54mm_Vertical"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Datasheet" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Description" "Generic connector, single row, 01x02, script generated"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_keywords" "connector"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_fp_filters" "Connector*:*_1x??_*"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(symbol "Conn_01x02_Bridge_1_1"
-				(rectangle
-					(start 0.8636 0.127)
-					(end 0 -0.127)
-					(stroke
-						(width 0.1524)
-						(type default)
-					)
-					(fill
-						(type outline)
-					)
-				)
-				(rectangle
-					(start 0.8636 -2.413)
-					(end 0 -2.667)
-					(stroke
-						(width 0.1524)
-						(type default)
-					)
-					(fill
-						(type outline)
-					)
-				)
-				(polyline
-					(pts
-						(xy 1.27 0) (xy 0.8636 0)
-					)
-					(stroke
-						(width 0.1524)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 1.27 -2.54) (xy 0.8636 -2.54)
-					)
-					(stroke
-						(width 0.1524)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(pin passive line
-					(at 5.08 0 180)
-					(length 3.81)
-					(name "Pin_1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 5.08 -2.54 180)
-					(length 3.81)
-					(name "Pin_2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
-		(symbol "BuzzerPendant:Conn_02x04_Odd_Even"
-			(pin_names
-				(offset 1.016)
-				(hide yes)
-			)
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(in_pos_files yes)
-			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "J"
-				(at 1.27 5.08 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Value" "Conn_02x04_Odd_Even"
-				(at 1.27 -7.62 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Footprint" "BuzzerPendant:PinHeader_2x04_P2.54mm_Vertical"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Datasheet" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Description" "Generic connector, double row, 02x04, odd/even pin numbering scheme (row 1 odd numbers, row 2 even numbers), script generated (kicad-library-utils/schlib/autogen/connector/)"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_keywords" "connector"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_fp_filters" "Connector*:*_2x??_*"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(symbol "Conn_02x04_Odd_Even_1_1"
-				(rectangle
-					(start -1.27 3.81)
-					(end 3.81 -6.35)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type background)
-					)
-				)
-				(rectangle
-					(start -1.27 2.667)
-					(end 0 2.413)
-					(stroke
-						(width 0.1524)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(rectangle
-					(start -1.27 0.127)
-					(end 0 -0.127)
-					(stroke
-						(width 0.1524)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(rectangle
-					(start -1.27 -2.413)
-					(end 0 -2.667)
-					(stroke
-						(width 0.1524)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(rectangle
-					(start -1.27 -4.953)
-					(end 0 -5.207)
-					(stroke
-						(width 0.1524)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(rectangle
-					(start 3.81 2.667)
-					(end 2.54 2.413)
-					(stroke
-						(width 0.1524)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(rectangle
-					(start 3.81 0.127)
-					(end 2.54 -0.127)
-					(stroke
-						(width 0.1524)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(rectangle
-					(start 3.81 -2.413)
-					(end 2.54 -2.667)
-					(stroke
-						(width 0.1524)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(rectangle
-					(start 3.81 -4.953)
-					(end 2.54 -5.207)
-					(stroke
-						(width 0.1524)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(pin passive line
-					(at -5.08 2.54 0)
-					(length 3.81)
-					(name "Pin_1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 7.62 2.54 180)
-					(length 3.81)
-					(name "Pin_2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at -5.08 0 0)
-					(length 3.81)
-					(name "Pin_3"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "3"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 7.62 0 180)
-					(length 3.81)
-					(name "Pin_4"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "4"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at -5.08 -2.54 0)
-					(length 3.81)
-					(name "Pin_5"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "5"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 7.62 -2.54 180)
-					(length 3.81)
-					(name "Pin_6"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "6"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at -5.08 -5.08 0)
-					(length 3.81)
-					(name "Pin_7"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "7"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 7.62 -5.08 180)
-					(length 3.81)
-					(name "Pin_8"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "8"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -2033,7 +1736,7 @@
 			(in_pos_files yes)
 			(duplicate_pin_numbers_are_jumpers no)
 			(property "Reference" "D"
-				(at 0 2.54 0)
+				(at 4.318 1.27 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(effects
@@ -2043,7 +1746,7 @@
 				)
 			)
 			(property "Value" "LED"
-				(at 0 -2.54 0)
+				(at 5.334 -1.016 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(effects
@@ -2075,17 +1778,6 @@
 				)
 			)
 			(property "Description" "Light emitting diode, Colorless lens"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Sim.Pins" "1=K 2=A"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -2143,7 +1835,7 @@
 			(symbol "LED_0_1"
 				(polyline
 					(pts
-						(xy -3.048 -0.762) (xy -4.572 -2.286) (xy -3.81 -2.286) (xy -4.572 -2.286) (xy -4.572 -1.524)
+						(xy 0 -1.27) (xy 0 1.27)
 					)
 					(stroke
 						(width 0)
@@ -2155,31 +1847,7 @@
 				)
 				(polyline
 					(pts
-						(xy -1.778 -0.762) (xy -3.302 -2.286) (xy -2.54 -2.286) (xy -3.302 -2.286) (xy -3.302 -1.524)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -1.27 0) (xy 1.27 0)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -1.27 -1.27) (xy -1.27 1.27)
+						(xy 1.27 1.27) (xy -1.27 1.27) (xy 0 -1.27) (xy 1.27 1.27)
 					)
 					(stroke
 						(width 0.254)
@@ -2191,10 +1859,34 @@
 				)
 				(polyline
 					(pts
-						(xy 1.27 -1.27) (xy 1.27 1.27) (xy -1.27 0) (xy 1.27 -1.27)
+						(xy 1.27 -1.27) (xy -1.27 -1.27)
 					)
 					(stroke
 						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.6988 0.7024) (xy 3.2228 -0.8216) (xy 3.2228 -0.0596) (xy 3.2228 -0.8216) (xy 2.4608 -0.8216)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.6988 -0.5676) (xy 3.2228 -2.0916) (xy 3.2228 -1.3296) (xy 3.2228 -2.0916) (xy 2.4608 -2.0916)
+					)
+					(stroke
+						(width 0)
 						(type default)
 					)
 					(fill
@@ -2204,8 +1896,8 @@
 			)
 			(symbol "LED_1_1"
 				(pin passive line
-					(at -3.81 0 0)
-					(length 2.54)
+					(at 0 -2.54 90)
+					(length 1.27)
 					(name "K"
 						(effects
 							(font
@@ -2222,9 +1914,538 @@
 					)
 				)
 				(pin passive line
-					(at 3.81 0 180)
-					(length 2.54)
+					(at 0 2.54 270)
+					(length 1.27)
 					(name "A"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "BuzzerPendant:L_1uH"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0.254)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "L"
+				(at 0.635 2.54 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Value" "1uH"
+				(at 0.635 -2.54 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Footprint" "BuzzerPendant:WE-PMCI_1008"
+				(at 0.9652 -3.81 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" "https://www.we-online.com/components/products/datasheet/74479288210.pdf"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Inductor"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Manufacturer" "Würth Elektronik"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Mfr PN" "74479288210"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "ind inductor 1u 1uH"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "C_*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "L_1uH_0_1"
+				(arc
+					(start 0 2.54)
+					(mid 0.449 2.354)
+					(end 0.635 1.905)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(arc
+					(start 0.635 1.905)
+					(mid 0.449 1.456)
+					(end 0 1.27)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(arc
+					(start 0 1.27)
+					(mid 0.449 1.084)
+					(end 0.635 0.635)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(arc
+					(start 0.635 0.635)
+					(mid 0.449 0.186)
+					(end 0 0)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(arc
+					(start 0 0)
+					(mid 0.449 -0.186)
+					(end 0.635 -0.635)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(arc
+					(start 0.635 -0.635)
+					(mid 0.449 -1.084)
+					(end 0 -1.27)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(arc
+					(start 0 -1.27)
+					(mid 0.449 -1.456)
+					(end 0.635 -1.905)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(arc
+					(start 0.635 -1.905)
+					(mid 0.449 -2.354)
+					(end 0 -2.54)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "L_1uH_1_1"
+				(pin passive line
+					(at 0 5.08 270)
+					(length 2.54)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -5.08 90)
+					(length 2.54)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "BuzzerPendant:R_100k"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "R"
+				(at 2.032 1.27 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "100k"
+				(at 4.064 -1.524 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" "BuzzerPendant:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder"
+				(at -1.778 0 90)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Resistor"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "R res resistor"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "R_*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "R_100k_0_1"
+				(rectangle
+					(start -1.016 2.54)
+					(end 1.016 -2.54)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "R_100k_1_1"
+				(pin passive line
+					(at 0 5.08 270)
+					(length 2.54)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -5.08 90)
+					(length 2.54)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "BuzzerPendant:R_10k"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "R"
+				(at 2.032 1.27 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "10k"
+				(at 4.064 -1.524 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" "BuzzerPendant:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder"
+				(at -1.778 0 90)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Resistor"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "R res resistor"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "R_*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "R_10k_0_1"
+				(rectangle
+					(start -1.016 2.54)
+					(end 1.016 -2.54)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "R_10k_1_1"
+				(pin passive line
+					(at 0 5.08 270)
+					(length 2.54)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -5.08 90)
+					(length 2.54)
+					(name ""
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -2344,8 +2565,8 @@
 			)
 			(symbol "R_330R_1_1"
 				(pin passive line
-					(at 0 3.81 270)
-					(length 1.27)
+					(at 0 5.08 270)
+					(length 2.54)
 					(name ""
 						(effects
 							(font
@@ -2362,8 +2583,148 @@
 					)
 				)
 				(pin passive line
-					(at 0 -3.81 90)
-					(length 1.27)
+					(at 0 -5.08 90)
+					(length 2.54)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "BuzzerPendant:R_453k"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "R"
+				(at 2.032 1.27 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "453k"
+				(at 4.064 -1.524 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" "BuzzerPendant:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder"
+				(at -1.778 0 90)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Resistor"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "R res resistor"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "R_*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "R_453k_0_1"
+				(rectangle
+					(start -1.016 2.54)
+					(end 1.016 -2.54)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "R_453k_1_1"
+				(pin passive line
+					(at 0 5.08 270)
+					(length 2.54)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -5.08 90)
+					(length 2.54)
 					(name ""
 						(effects
 							(font
@@ -2506,8 +2867,8 @@
 			)
 			(symbol "R_80R_1_1"
 				(pin passive line
-					(at 0 3.81 270)
-					(length 1.27)
+					(at 0 5.08 270)
+					(length 2.54)
 					(name ""
 						(effects
 							(font
@@ -2524,8 +2885,8 @@
 					)
 				)
 				(pin passive line
-					(at 0 -3.81 90)
-					(length 1.27)
+					(at 0 -5.08 90)
+					(length 2.54)
 					(name ""
 						(effects
 							(font
@@ -2534,6 +2895,238 @@
 						)
 					)
 					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "BuzzerPendant:TPS61023"
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "U"
+				(at -10.16 7.62 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Value" "TPS61023"
+				(at 2.54 7.62 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Footprint" "BuzzerPendant:SOT-563"
+				(at -15.494 -1.016 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+						(italic yes)
+					)
+					(justify left)
+				)
+			)
+			(property "Datasheet" "https://www.ti.com/lit/ds/symlink/tps61023.pdf"
+				(at 0 -1.016 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "3.7-A Boost Converter with 0.5-V Ultra-low Input Voltage, fixed Output 2.2V~5.0V, PWM/PFM auto. switching control, SOT-563"
+				(at 0 -1.27 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Manufacturer" "Texas Instruments"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Mfr PN" "TPS61023DRLR"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "Boost converter, Ultra-low input voltage, DCDC"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "DFN*1EP*3x2mm*P0.5mm*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "TPS61023_0_1"
+				(rectangle
+					(start -10.16 5.08)
+					(end 10.16 -12.7)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+			)
+			(symbol "TPS61023_1_1"
+				(pin input line
+					(at 12.7 -10.16 180)
+					(length 2.54)
+					(name "FB"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at -12.7 -5.08 0)
+					(length 2.54)
+					(name "EN"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at -12.7 2.54 0)
+					(length 2.54)
+					(name "V_{IN}"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -15.24 90)
+					(length 2.54)
+					(name "GND"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 12.7 2.54 180)
+					(length 2.54)
+					(name "SW"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "5"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin power_out line
+					(at 12.7 0 180)
+					(length 2.54)
+					(name "V_{OUT}"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "6"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -2585,7 +3178,7 @@
 					)
 				)
 			)
-			(property "Datasheet" ""
+			(property "Datasheet" "https://www.sameskydevices.com/product/resource/ts09.pdf"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -2597,6 +3190,28 @@
 				)
 			)
 			(property "Description" "1x DIP Switch, Single Pole Single Throw (SPST) switch, small symbol"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Manufacturer" "Same Sky"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Mfr PN" "TS09-63-25-R-260-SMT-TR"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -2731,7 +3346,7 @@
 				)
 			)
 			(property "Value" "V_BAT"
-				(at 0 2.286 0)
+				(at 0 3.81 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(effects
@@ -2787,7 +3402,7 @@
 			(symbol "V_BAT_0_1"
 				(polyline
 					(pts
-						(xy -1.27 1.27) (xy 0 1.27)
+						(xy -1.27 2.54) (xy 0 2.54)
 					)
 					(stroke
 						(width 0)
@@ -2799,7 +3414,7 @@
 				)
 				(polyline
 					(pts
-						(xy 0 1.27) (xy 1.27 1.27)
+						(xy 0 2.54) (xy 1.27 2.54)
 					)
 					(stroke
 						(width 0)
@@ -2811,7 +3426,7 @@
 				)
 				(polyline
 					(pts
-						(xy 0 0) (xy 0 1.27)
+						(xy 0 0) (xy 0 2.54)
 					)
 					(stroke
 						(width 0)
@@ -2844,1258 +3459,576 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "BuzzerPendant:XCL206B333"
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(in_pos_files yes)
-			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "U"
-				(at -11.43 7.62 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left)
-				)
-			)
-			(property "Value" "XCL206B333CR-G"
-				(at 1.27 7.874 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left)
-				)
-			)
-			(property "Footprint" "BuzzerPendant:CL-2025-02"
-				(at -15.494 -1.016 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-						(italic yes)
-					)
-					(justify left)
-				)
-			)
-			(property "Datasheet" "https://product.torexsemi.com/system/files/series/xcl206.pdf"
-				(at 0 -1.016 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Description" "Synchronous Step-Down regulator, fixed Output 0.8V~4.0V / 600mA, PWM/PFM auto. switching control, CL-2025-2"
-				(at 0 -1.27 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_keywords" "Step-Down/Up Boost micro DC-DC converter"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_fp_filters" "DFN*1EP*3x2mm*P0.5mm*"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(symbol "XCL206B333_0_1"
-				(rectangle
-					(start -11.43 6.35)
-					(end 11.43 -6.35)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type background)
-					)
-				)
-			)
-			(symbol "XCL206B333_1_1"
-				(pin input line
-					(at -13.97 3.81 0)
-					(length 2.54)
-					(name "L_{X}"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin power_in line
-					(at -13.97 0 0)
-					(length 2.54)
-					(name "V_{SS}"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin power_out line
-					(at -13.97 -3.81 0)
-					(length 2.54)
-					(name "V_{OUT}"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "3"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 13.97 -3.81 180)
-					(length 2.54)
-					(name "CE/MODE"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "4"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin power_in line
-					(at 13.97 0 180)
-					(length 2.54)
-					(name "V_{SS}"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "5"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin power_out line
-					(at 13.97 3.81 180)
-					(length 2.54)
-					(name "V_{IN}"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "6"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 0 8.89 270)
-					(length 2.54)
-					(name "L_{1}"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "7"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 0 -8.89 90)
-					(length 2.54)
-					(name "L_{2}"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "8"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 2.54 -8.89 90)
-					(length 2.54)
-					(hide yes)
-					(name "GND"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "9"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
-	)
-	(junction
-		(at 227.33 119.38)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "179bc046-9a5f-4e85-893c-349866825815")
-	)
-	(junction
-		(at 83.82 132.08)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "2447fc7a-5a14-4a7e-ad14-23b6da2e1830")
-	)
-	(junction
-		(at 128.27 115.57)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "31facdec-be33-4fa7-9c74-33769e750900")
-	)
-	(junction
-		(at 144.78 58.42)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "37ca7962-cd7e-407f-b8a1-d47fa7c842cf")
-	)
-	(junction
-		(at 227.33 134.62)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "3e646cf5-f9c7-4247-8484-bb4f43de0a58")
-	)
-	(junction
-		(at 168.91 125.73)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "62864780-39bc-4c2a-b9a7-6a5702481c4a")
-	)
-	(junction
-		(at 92.71 49.53)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "68d998bb-5088-4258-a379-ab71689dc23b")
-	)
-	(junction
-		(at 101.6 66.04)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "7d7f2802-c8fd-493a-889e-e4bf005590f0")
-	)
-	(junction
-		(at 153.67 66.04)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "962ecba6-3b20-46b1-90d7-81c355cc5207")
-	)
-	(junction
-		(at 162.56 58.42)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "9d387df2-f70a-49b4-8a2b-e2b8ac117365")
-	)
-	(junction
-		(at 92.71 38.1)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "9f2944f5-1133-4e67-9a6f-912bed5c22a1")
-	)
-	(junction
-		(at 149.86 119.38)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "b1519e4d-2ab6-4f60-bf3c-825ae0cfa8a5")
-	)
-	(junction
-		(at 92.71 109.22)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "c6afe48b-a232-4b6a-ab97-20413f7e2ed6")
-	)
-	(junction
-		(at 139.7 58.42)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "cf002011-ec36-48ec-abd3-169774ef4493")
-	)
-	(wire
-		(pts
-			(xy 83.82 109.22) (xy 83.82 123.19)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "08944158-9958-4107-9c02-aa45de447390")
-	)
-	(wire
-		(pts
-			(xy 135.89 125.73) (xy 135.89 119.38)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "097d50d1-db89-4ce2-9373-d92322f0e20c")
-	)
-	(wire
-		(pts
-			(xy 135.89 119.38) (xy 149.86 119.38)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "0a8cbbde-12ad-4108-9383-f7ace5ec98d1")
-	)
-	(wire
-		(pts
-			(xy 130.81 49.53) (xy 132.08 49.53)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "0f3cc2fa-52c6-4b84-9efc-5e7c13ad5d1b")
-	)
-	(wire
-		(pts
-			(xy 153.67 66.04) (xy 153.67 67.31)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "0fc8abfe-d973-445e-aecc-b4b1c08df65c")
-	)
-	(wire
-		(pts
-			(xy 95.25 138.43) (xy 101.6 138.43)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "10a13dbc-02a1-4a8d-9cf0-a7e69980dbfb")
-	)
-	(wire
-		(pts
-			(xy 92.71 109.22) (xy 102.87 109.22)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "10b1336a-4c26-488e-bae9-470f7737330a")
-	)
-	(wire
-		(pts
-			(xy 83.82 130.81) (xy 83.82 132.08)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "119104cd-b418-484b-844a-e6c8caf2b402")
-	)
-	(wire
-		(pts
-			(xy 227.33 134.62) (xy 234.95 134.62)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "164839f1-070f-4e83-a2da-70c40310ec19")
-	)
-	(wire
-		(pts
-			(xy 219.71 119.38) (xy 227.33 119.38)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "179d5dd7-a9f7-47b8-956c-1ff85bcd4316")
-	)
-	(wire
-		(pts
-			(xy 93.98 128.27) (xy 102.87 128.27)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "186eebc2-8bf1-41a0-b302-09c1313f0b66")
-	)
-	(wire
-		(pts
-			(xy 88.9 66.04) (xy 101.6 66.04)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "1caccde0-a0ed-4d57-b133-a8c17e19fc11")
-	)
-	(wire
-		(pts
-			(xy 130.81 53.34) (xy 153.67 53.34)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "22162f67-da44-4f87-995e-bf8b146ec896")
-	)
-	(wire
-		(pts
-			(xy 227.33 119.38) (xy 234.95 119.38)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "25a83458-0ef5-4f40-8a2b-e0fb0073b2be")
-	)
-	(wire
-		(pts
-			(xy 101.6 66.04) (xy 101.6 67.31)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "2719fc92-ad65-46fe-ab49-4673c5e6967e")
-	)
-	(wire
-		(pts
-			(xy 133.35 130.81) (xy 134.62 130.81)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "296c5940-a6f2-4c8e-80a3-d2aedc820755")
-	)
-	(wire
-		(pts
-			(xy 93.98 128.27) (xy 93.98 132.08)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "2cd366fd-4160-4ebf-9e0d-62d580699e30")
-	)
-	(wire
-		(pts
-			(xy 88.9 49.53) (xy 92.71 49.53)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "34e9573c-ec9c-4d35-bcd2-c3d12af894b6")
-	)
-	(wire
-		(pts
-			(xy 48.26 40.64) (xy 50.8 40.64)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "3b32f6d4-2942-47fa-91a8-63b9b6b61fbe")
-	)
-	(wire
-		(pts
-			(xy 50.8 78.74) (xy 50.8 81.28)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "3f68191d-537f-4a3d-9fb7-281fea6bfa3b")
-	)
-	(wire
-		(pts
-			(xy 116.84 64.77) (xy 139.7 64.77)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "471b0a7d-b0c9-44ed-941b-dc79f2105376")
-	)
-	(wire
-		(pts
-			(xy 134.62 138.43) (xy 140.97 138.43)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "4a86860e-0cfd-4a3d-af31-6ce8a3f2c477")
-	)
-	(wire
-		(pts
-			(xy 116.84 62.23) (xy 116.84 64.77)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "4dbee7cb-44db-4b6c-aa18-b18304478969")
-	)
-	(wire
-		(pts
-			(xy 83.82 132.08) (xy 93.98 132.08)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "4f882319-4e08-4ec6-9c47-c4397a35295d")
-	)
-	(wire
-		(pts
-			(xy 92.71 49.53) (xy 102.87 49.53)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "509bb808-66da-4c30-805c-d8f79777b8b1")
-	)
-	(wire
-		(pts
-			(xy 132.08 58.42) (xy 132.08 57.15)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "52f371e1-4893-4c88-9adb-51cbb4fb61ee")
-	)
-	(wire
-		(pts
-			(xy 92.71 38.1) (xy 92.71 49.53)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "5331b13b-d8da-4568-ae4b-1345c37c0e2a")
-	)
-	(wire
-		(pts
-			(xy 134.62 130.81) (xy 134.62 138.43)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "56d426ef-d523-46b3-869d-96882e52682e")
-	)
-	(wire
-		(pts
-			(xy 83.82 109.22) (xy 92.71 109.22)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "5eaed560-f023-4df2-ba33-e77554eb296e")
-	)
-	(wire
-		(pts
-			(xy 168.91 146.05) (xy 168.91 149.86)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "6104c97f-5327-4646-a751-c1c53fc8e4a0")
-	)
-	(wire
-		(pts
-			(xy 116.84 43.18) (xy 116.84 44.45)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "677ba74c-f0e2-4ac2-a56c-40e8d51f85d7")
-	)
-	(wire
-		(pts
-			(xy 233.68 125.73) (xy 240.03 125.73)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "6935f9c7-5ed8-42f9-8b0b-825dfd0411d7")
-	)
-	(wire
-		(pts
-			(xy 227.33 134.62) (xy 219.71 134.62)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "7026d89c-ae1b-4a26-b05b-b275475476c9")
-	)
-	(wire
-		(pts
-			(xy 88.9 49.53) (xy 88.9 58.42)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "70d1940f-fe48-4d10-8140-7155f672e7de")
-	)
-	(wire
-		(pts
-			(xy 139.7 58.42) (xy 144.78 58.42)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "73ff0070-ca84-4bc6-9b7b-6eabe4cf6ad7")
-	)
-	(wire
-		(pts
-			(xy 101.6 130.81) (xy 101.6 138.43)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "76a86690-f040-4422-9c19-fa35dcf5c2a0")
-	)
-	(wire
-		(pts
-			(xy 214.63 125.73) (xy 220.98 125.73)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "7a12108c-54b3-4695-9b94-b2b8976f4609")
-	)
-	(wire
-		(pts
-			(xy 149.86 119.38) (xy 161.29 119.38)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "7de1a0eb-ffec-4baf-b96e-6869108eeb73")
-	)
-	(wire
-		(pts
-			(xy 50.8 73.66) (xy 48.26 73.66)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "7f648e83-b560-47b6-a17a-29f5789affc8")
-	)
-	(wire
-		(pts
-			(xy 162.56 55.88) (xy 162.56 58.42)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "80be367b-158e-4200-892b-7345a17c4be7")
-	)
-	(wire
-		(pts
-			(xy 134.62 115.57) (xy 134.62 123.19)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "814f4d52-d49c-4e52-89da-cbe89a23335e")
-	)
-	(wire
-		(pts
-			(xy 149.86 119.38) (xy 149.86 125.73)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "8173cb2c-9e0e-46a9-8891-90ea7db353cc")
-	)
-	(wire
-		(pts
-			(xy 132.08 57.15) (xy 130.81 57.15)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "825df63a-5b8c-4d58-bad1-df9f51f70fb9")
-	)
-	(wire
-		(pts
-			(xy 220.98 123.19) (xy 219.71 123.19)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "868e4c7f-f56f-41ec-9188-16d550601e46")
-	)
-	(wire
-		(pts
-			(xy 71.12 38.1) (xy 92.71 38.1)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "88b9df9f-7101-48d0-a9f8-018b3c6f6f46")
-	)
-	(wire
-		(pts
-			(xy 92.71 36.83) (xy 92.71 38.1)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "8df876ae-7f90-4a6f-881b-49cab5057c58")
-	)
-	(wire
-		(pts
-			(xy 149.86 125.73) (xy 153.67 125.73)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "8ed13a0c-95f5-430a-bc70-c418a251029b")
-	)
-	(wire
-		(pts
-			(xy 168.91 107.95) (xy 168.91 114.3)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "905dad3a-52ea-4178-bc24-66214ff09fc4")
-	)
-	(wire
-		(pts
-			(xy 227.33 118.11) (xy 227.33 119.38)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "91b9e162-8a97-4b91-8366-8a3d6bc42041")
-	)
-	(wire
-		(pts
-			(xy 101.6 130.81) (xy 102.87 130.81)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "95dfc923-4d36-4569-af17-6e9e606b01a7")
-	)
-	(wire
-		(pts
-			(xy 168.91 138.43) (xy 168.91 134.62)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "992b5b5a-506f-4cf4-a307-0473a16cc325")
-	)
-	(wire
-		(pts
-			(xy 102.87 109.22) (xy 102.87 123.19)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "993c551d-714b-4a7a-b376-4cdf75444542")
-	)
-	(wire
-		(pts
-			(xy 101.6 53.34) (xy 101.6 66.04)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "9b405d71-8628-4222-b27e-55ec7fa3bc83")
-	)
-	(wire
-		(pts
-			(xy 153.67 66.04) (xy 162.56 66.04)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "9e4a18f4-7361-45db-8c71-3cfcec13633f")
-	)
-	(wire
-		(pts
-			(xy 83.82 132.08) (xy 83.82 133.35)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "a0417161-14ae-4adc-8956-e39a06713718")
-	)
-	(wire
-		(pts
-			(xy 144.78 66.04) (xy 153.67 66.04)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "a0885e81-183a-49df-a234-3692e5efbd55")
-	)
-	(wire
-		(pts
-			(xy 227.33 135.89) (xy 227.33 134.62)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "a8b8108f-0e4d-4c0f-b39e-ddfe5699cbc3")
-	)
-	(wire
-		(pts
-			(xy 219.71 130.81) (xy 220.98 130.81)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "a932bfb8-b632-4032-84c0-f869c5259094")
-	)
-	(wire
-		(pts
-			(xy 132.08 58.42) (xy 139.7 58.42)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "a9933b2d-cb6f-4cf5-bf7a-45a634a65c79")
-	)
-	(wire
-		(pts
-			(xy 144.78 58.42) (xy 162.56 58.42)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "ac939355-369d-4d89-a0b2-77ed52e0cfd7")
-	)
-	(wire
-		(pts
-			(xy 92.71 107.95) (xy 92.71 109.22)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "ad4604e2-81df-42d0-bc90-716c914e699d")
-	)
-	(wire
-		(pts
-			(xy 219.71 134.62) (xy 219.71 130.81)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "af5c16d4-6c0c-4449-8950-d8a2f368fc90")
-	)
-	(wire
-		(pts
-			(xy 133.35 125.73) (xy 135.89 125.73)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "b2d78465-3a96-4e3a-a71f-86df946d5096")
-	)
-	(wire
-		(pts
-			(xy 214.63 128.27) (xy 220.98 128.27)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "b6787d67-69c5-4c67-95e4-9801d56dfa5b")
-	)
-	(wire
-		(pts
-			(xy 132.08 43.18) (xy 132.08 49.53)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "b67edcf3-4526-4468-b5b7-8635c24f9816")
-	)
-	(wire
-		(pts
-			(xy 233.68 123.19) (xy 234.95 123.19)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "befe6cc7-bde8-423c-b528-b3575f3f1b49")
-	)
-	(wire
-		(pts
-			(xy 128.27 115.57) (xy 134.62 115.57)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "bf609769-2423-48cb-a263-5bb9d2e58ab9")
-	)
-	(wire
-		(pts
-			(xy 48.26 78.74) (xy 50.8 78.74)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "c27a9f73-dfe2-4e28-9e7f-a4cf75810ffc")
-	)
-	(wire
-		(pts
-			(xy 48.26 38.1) (xy 68.58 38.1)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "c4053506-396e-4298-a3c6-a42dba1652dc")
-	)
-	(wire
-		(pts
-			(xy 234.95 130.81) (xy 234.95 134.62)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "c5ee1e87-ccfd-432d-b833-d288ce0e0822")
-	)
-	(wire
-		(pts
-			(xy 50.8 40.64) (xy 50.8 43.18)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "c63dc314-108a-4689-b68c-bb826270bf5f")
-	)
-	(wire
-		(pts
-			(xy 219.71 119.38) (xy 219.71 123.19)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "caf92897-5688-41b4-819f-7c2d63bee934")
-	)
-	(wire
-		(pts
-			(xy 233.68 128.27) (xy 240.03 128.27)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "cd0c594d-367c-427d-9b22-74556a5a51fa")
-	)
-	(wire
-		(pts
-			(xy 234.95 119.38) (xy 234.95 123.19)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "d416be7c-5950-4994-b1a6-a92ed33941cd")
-	)
-	(wire
-		(pts
-			(xy 92.71 57.15) (xy 102.87 57.15)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "d5c3c509-46ec-4318-a458-95dde9ff7d0e")
 	)
-	(wire
-		(pts
-			(xy 96.52 125.73) (xy 102.87 125.73)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "dc4fef88-fdc0-4658-aabb-d9ff26140df8")
-	)
-	(wire
-		(pts
-			(xy 134.62 123.19) (xy 133.35 123.19)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "dd0e4fe5-9cc0-48bc-85e1-d642a0f918ee")
-	)
-	(wire
-		(pts
-			(xy 139.7 58.42) (xy 139.7 64.77)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "ddc876eb-73aa-4c4a-bfcb-55854e52a486")
-	)
-	(wire
-		(pts
-			(xy 233.68 130.81) (xy 234.95 130.81)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "e1198953-d033-4f20-8775-576bbee8d285")
-	)
-	(wire
-		(pts
-			(xy 168.91 125.73) (xy 170.18 125.73)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "e2e827d8-27ea-4a6d-9df5-e9ea5c0bc7de")
-	)
-	(wire
-		(pts
-			(xy 133.35 128.27) (xy 137.16 128.27)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "eecc99f6-2134-424c-b16c-456f9a6a69b6")
-	)
-	(wire
-		(pts
-			(xy 83.82 148.59) (xy 83.82 149.86)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "eee21c0b-0a19-48c8-be77-053d4637a359")
-	)
-	(wire
-		(pts
-			(xy 168.91 125.73) (xy 168.91 127)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "ef26288d-7c0a-47fe-91f3-153d6239193e")
-	)
-	(wire
-		(pts
-			(xy 92.71 49.53) (xy 92.71 57.15)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "f229a197-450c-4c72-99b6-4cf40c7bacb9")
-	)
-	(wire
-		(pts
-			(xy 116.84 43.18) (xy 132.08 43.18)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "f796845f-b178-428f-8161-477415e4f9bd")
-	)
-	(wire
-		(pts
-			(xy 101.6 53.34) (xy 102.87 53.34)
-		)
+	(text_box "VRef = 0.595 (typ.)\nRBot < 300k\nVOut = VRef * (RTop / RBot + 1)"
+		(exclude_from_sim no)
+		(at 88.9 77.9883 0)
+		(size 38.1 8.3717)
+		(margins 0.9525 0.9525 0.9525 0.9525)
 		(stroke
 			(width 0)
-			(type default)
-		)
-		(uuid "f8796b1e-049f-443c-82a1-97f5f70d8faf")
-	)
-	(wire
-		(pts
-			(xy 168.91 124.46) (xy 168.91 125.73)
+			(type solid)
 		)
-		(stroke
-			(width 0)
-			(type default)
+		(fill
+			(type color)
+			(color 255 248 198 1)
 		)
-		(uuid "fd72887f-97c2-45c8-bf46-eb78a74ce35f")
-	)
-	(label "PA6"
-		(at 214.63 125.73 0)
 		(effects
 			(font
 				(size 1.27 1.27)
+				(thickness 0.254)
+				(bold yes)
 			)
-			(justify left bottom)
+			(justify left top)
 		)
-		(uuid "18a02702-f604-458f-af71-4c26dcb762f6")
+		(uuid "bb5a1f91-4616-401a-bdb5-4c34ddb63df1")
 	)
-	(label "PA1"
-		(at 240.03 125.73 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
+	(junction
+		(at 60.96 134.62)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "0df4ad8d-a5d6-4901-adab-7ec57cdf5eec")
+	)
+	(junction
+		(at 124.46 60.96)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "1bcf665d-533f-4ee2-bfba-b9475cce9624")
+	)
+	(junction
+		(at 137.16 50.8)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "23304a94-2b3a-4fdb-8470-986cdb33004f")
+	)
+	(junction
+		(at 124.46 50.8)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "324b4a20-91d2-4aab-921c-af9a636ead5b")
+	)
+	(junction
+		(at 147.32 66.04)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "680d65ec-4bb9-4d77-a224-7104f00965ae")
+	)
+	(junction
+		(at 86.36 40.64)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "6ddd3676-8bc7-493f-9f15-07803148d27e")
+	)
+	(junction
+		(at 86.36 48.26)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "8d1e2fda-0d69-40ca-856d-af29a6ff7374")
+	)
+	(junction
+		(at 129.54 109.22)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "d3d9dfc3-99d1-4d60-bbfc-90124679b873")
+	)
+	(junction
+		(at 78.74 40.64)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "ffcf576a-b327-4cba-a34c-46425722dd41")
+	)
+	(wire
+		(pts
+			(xy 144.78 134.62) (xy 149.86 134.62)
 		)
-		(uuid "2a4884a0-9689-40a3-b58c-a9b497720be3")
-	)
-	(label "PA2"
-		(at 240.03 128.27 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
+		(stroke
+			(width 0)
+			(type default)
 		)
-		(uuid "3f85982f-f1ef-4e6f-94e6-2d2c2b0d2459")
+		(uuid "03270e51-baa0-4262-9332-24922501da55")
 	)
-	(label "PA3"
-		(at 153.67 125.73 0)
+	(wire
+		(pts
+			(xy 78.74 40.64) (xy 86.36 40.64)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0973637b-41a0-4357-b8c1-e28fdb20c38d")
+	)
+	(wire
+		(pts
+			(xy 78.74 45.72) (xy 78.74 40.64)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0a623311-ea5c-4f1a-8138-4fb28d3f8766")
+	)
+	(wire
+		(pts
+			(xy 119.38 109.22) (xy 119.38 121.92)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0fefab39-1f9d-4d39-a00e-a8545db71f99")
+	)
+	(wire
+		(pts
+			(xy 137.16 50.8) (xy 137.16 48.26)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "11e8672d-0b04-4874-b7fa-f8e1ef7c7eab")
+	)
+	(wire
+		(pts
+			(xy 86.36 48.26) (xy 86.36 58.42)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "12da6e86-bc3f-4c47-8155-20de88c8a761")
+	)
+	(wire
+		(pts
+			(xy 86.36 38.1) (xy 86.36 40.64)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "12dc0af6-017b-4848-b20a-9a595f00a778")
+	)
+	(wire
+		(pts
+			(xy 68.58 71.12) (xy 68.58 58.42)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "158fb6c7-789c-4174-b830-97ad0b5299d8")
+	)
+	(wire
+		(pts
+			(xy 111.76 40.64) (xy 124.46 40.64)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "17b0a645-3353-4f5d-9eb5-9029240a4435")
+	)
+	(wire
+		(pts
+			(xy 60.96 116.84) (xy 60.96 121.92)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1d6e1a1d-5854-4653-b8bb-2498bd1a9fdc")
+	)
+	(wire
+		(pts
+			(xy 119.38 109.22) (xy 129.54 109.22)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "222e835f-99a8-442c-a7f3-e923685afe4a")
+	)
+	(wire
+		(pts
+			(xy 119.38 48.26) (xy 124.46 48.26)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2629da94-1c64-4c42-991e-b835ad8e84f0")
+	)
+	(wire
+		(pts
+			(xy 96.52 111.76) (xy 96.52 114.3)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "27ece71c-be50-49fd-983e-1c44f9c721f6")
+	)
+	(wire
+		(pts
+			(xy 86.36 71.12) (xy 86.36 63.5)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2b8293eb-ed4f-4b2e-acb3-21ab02fdf517")
+	)
+	(wire
+		(pts
+			(xy 68.58 50.8) (xy 68.58 40.64)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "38d8a91d-d702-4b05-9fd1-9c782b6a1565")
+	)
+	(wire
+		(pts
+			(xy 86.36 48.26) (xy 93.98 48.26)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "420ea5b7-e8d3-4307-bbc1-af976b02fb2c")
+	)
+	(wire
+		(pts
+			(xy 119.38 60.96) (xy 124.46 60.96)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "435eeea6-2ffd-4d68-ac98-006c6f34d4ba")
+	)
+	(wire
+		(pts
+			(xy 129.54 109.22) (xy 129.54 111.76)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "46edcfe6-b2e2-441e-a38d-4bd107fa0645")
+	)
+	(wire
+		(pts
+			(xy 180.34 116.84) (xy 180.34 121.92)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4885b773-e345-49dc-b049-8d9ec79dd1d8")
+	)
+	(wire
+		(pts
+			(xy 157.48 50.8) (xy 137.16 50.8)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4e151e60-1e04-480e-8170-976520cf6d7f")
+	)
+	(wire
+		(pts
+			(xy 86.36 134.62) (xy 93.98 134.62)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4fa87a17-fd19-4e0a-9361-7c5bf6b78fcf")
+	)
+	(wire
+		(pts
+			(xy 93.98 111.76) (xy 96.52 111.76)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "538b45dc-f7ff-468e-a438-0f9374344cee")
+	)
+	(wire
+		(pts
+			(xy 180.34 132.08) (xy 180.34 137.16)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "64447f98-d8a7-4563-a003-613f6a41360a")
+	)
+	(wire
+		(pts
+			(xy 124.46 50.8) (xy 137.16 50.8)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "676abfc3-863b-4a19-975d-6b3f540736d1")
+	)
+	(wire
+		(pts
+			(xy 157.48 63.5) (xy 157.48 66.04)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "68ef3113-37ab-4f02-948f-c148523d62c7")
+	)
+	(wire
+		(pts
+			(xy 144.78 129.54) (xy 149.86 129.54)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6b5fb668-21e0-4d0b-b5e7-55d939edf11c")
+	)
+	(wire
+		(pts
+			(xy 137.16 63.5) (xy 137.16 66.04)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6f4d9c7a-bb71-4d53-8b8b-717177af1a29")
+	)
+	(wire
+		(pts
+			(xy 86.36 40.64) (xy 86.36 48.26)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7337b525-892f-49c7-909e-4b9012b791dc")
+	)
+	(wire
+		(pts
+			(xy 157.48 58.42) (xy 157.48 50.8)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7545c17f-a44c-4eca-b8cd-cef9df55ee0e")
+	)
+	(wire
+		(pts
+			(xy 157.48 66.04) (xy 147.32 66.04)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7df8ead4-0edc-429f-a61d-3432f0718707")
+	)
+	(wire
+		(pts
+			(xy 167.64 127) (xy 172.72 127)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7f533925-a89f-4cad-89f9-033b297a17d1")
+	)
+	(wire
+		(pts
+			(xy 129.54 106.68) (xy 129.54 109.22)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "803ecb37-efe0-418a-8e1b-a3c5c373647e")
+	)
+	(wire
+		(pts
+			(xy 78.74 55.88) (xy 93.98 55.88)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8327f43f-a582-4413-82c7-297ceba56ae8")
+	)
+	(wire
+		(pts
+			(xy 147.32 71.12) (xy 147.32 66.04)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8f926b3c-a80e-41b3-a2c2-54cd066681cf")
+	)
+	(wire
+		(pts
+			(xy 60.96 137.16) (xy 60.96 134.62)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "93bf60ca-081a-452f-bcb4-0527a1ce5aaa")
+	)
+	(wire
+		(pts
+			(xy 144.78 132.08) (xy 149.86 132.08)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "95348dc4-85bf-4c08-9c56-fb2af65c4b44")
+	)
+	(wire
+		(pts
+			(xy 119.38 50.8) (xy 124.46 50.8)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "98cd49f7-d297-4386-9681-5ae6f7fab3c6")
+	)
+	(wire
+		(pts
+			(xy 60.96 132.08) (xy 60.96 134.62)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9f18c0fa-5e1e-4555-824a-50bb2be4cf48")
+	)
+	(wire
+		(pts
+			(xy 86.36 132.08) (xy 93.98 132.08)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a1b65ae3-87a0-4110-a03a-24cb78fedfc0")
+	)
+	(wire
+		(pts
+			(xy 60.96 134.62) (xy 66.04 134.62)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "abe37e59-4d4c-4439-b473-395cfcea652a")
+	)
+	(wire
+		(pts
+			(xy 124.46 40.64) (xy 124.46 48.26)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "acf2b07c-c47f-46b7-94a5-d2c990c35e9b")
+	)
+	(wire
+		(pts
+			(xy 144.78 127) (xy 149.86 127)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ae287438-e5b0-4d5b-9b56-77c32a4e9d18")
+	)
+	(wire
+		(pts
+			(xy 93.98 106.68) (xy 99.06 106.68)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c0363d4d-a52f-49bf-8772-75e3cd1f6228")
+	)
+	(wire
+		(pts
+			(xy 106.68 66.04) (xy 106.68 71.12)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c081aadb-a5dc-4723-8ebe-ad455bd9d94b")
+	)
+	(wire
+		(pts
+			(xy 68.58 40.64) (xy 78.74 40.64)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c667d3f7-3321-4a2e-8a4d-66fac66b9e10")
+	)
+	(wire
+		(pts
+			(xy 119.38 142.24) (xy 119.38 139.7)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "cfe2ac71-d2a9-4290-a7fa-e042760f874e")
+	)
+	(wire
+		(pts
+			(xy 137.16 50.8) (xy 137.16 58.42)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d144aae9-567b-40b2-8684-ec1afcd255f6")
+	)
+	(wire
+		(pts
+			(xy 86.36 40.64) (xy 101.6 40.64)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d727a292-839b-4345-b41c-4f33cef36311")
+	)
+	(wire
+		(pts
+			(xy 147.32 66.04) (xy 137.16 66.04)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ddae2a12-aaa4-485b-8f34-3fc03f7be459")
+	)
+	(label "LED"
+		(at 86.36 134.62 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -4105,7 +4038,7 @@
 		(uuid "7adc2577-4139-43a1-a304-4d0f6f7991fc")
 	)
 	(label "UPDI"
-		(at 50.8 73.66 0)
+		(at 99.06 106.68 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -4114,8 +4047,28 @@
 		)
 		(uuid "7cf196bc-ad20-4ad4-859d-8071679f89c5")
 	)
+	(label "LED"
+		(at 167.64 127 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "7f454bfb-c6ff-4933-b5f0-63f38267a4db")
+	)
+	(label "SW_SEL"
+		(at 149.86 134.62 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "87998e84-8d9a-4193-829a-310039b5cf75")
+	)
 	(label "PA1"
-		(at 95.25 138.43 0)
+		(at 149.86 127 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -4125,7 +4078,7 @@
 		(uuid "8c4a8f0d-04d2-48b3-99a2-baea0a308353")
 	)
 	(label "UPDI"
-		(at 137.16 128.27 0)
+		(at 86.36 132.08 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -4135,7 +4088,7 @@
 		(uuid "92ae22d6-2040-41b5-a27f-393a80b9f0c7")
 	)
 	(label "PA2"
-		(at 140.97 138.43 0)
+		(at 149.86 129.54 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -4145,7 +4098,7 @@
 		(uuid "b29dd262-593e-48a1-8027-39da53be8572")
 	)
 	(label "PA6"
-		(at 96.52 125.73 0)
+		(at 149.86 132.08 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -4154,19 +4107,19 @@
 		)
 		(uuid "bf691487-ed43-48a8-a501-1bed2a60885a")
 	)
-	(label "PA3"
-		(at 214.63 128.27 0)
+	(label "SW_SEL"
+		(at 66.04 134.62 0)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
 			(justify left bottom)
 		)
-		(uuid "efd05811-a0ee-42df-b98d-dea18af2232d")
+		(uuid "f0a7c12d-8026-4be7-9c47-7a796db71a53")
 	)
 	(symbol
 		(lib_id "BuzzerPendant:GND")
-		(at 50.8 81.28 0)
+		(at 119.38 142.24 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -4174,9 +4127,9 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "0a806061-e2b5-4dda-ac89-eeaf0bae9e87")
-		(property "Reference" "#PWR07"
-			(at 50.8 81.28 0)
+		(uuid "00d7cef0-012d-485e-9a2c-a421e3e0fdc3")
+		(property "Reference" "#PWR19"
+			(at 119.38 142.24 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4187,7 +4140,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 50.8 85.09 0)
+			(at 119.38 146.05 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4197,7 +4150,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 50.8 81.28 0)
+			(at 119.38 142.24 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4208,7 +4161,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 50.8 81.28 0)
+			(at 119.38 142.24 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4219,7 +4172,84 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GNDREF\" , reference supply ground"
-			(at 50.8 81.28 0)
+			(at 119.38 142.24 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "3dc176ef-57a9-46d6-b986-8c4ce7326590")
+		)
+		(instances
+			(project "BuzzerPendant"
+				(path "/9cbebcf6-1e53-4c12-85c0-2d43c457d334"
+					(reference "#PWR19")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "BuzzerPendant:GND")
+		(at 96.52 114.3 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "0a806061-e2b5-4dda-ac89-eeaf0bae9e87")
+		(property "Reference" "#PWR7"
+			(at 96.52 114.3 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 96.52 118.11 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 96.52 114.3 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 96.52 114.3 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GNDREF\" , reference supply ground"
+			(at 96.52 114.3 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4235,84 +4265,7 @@
 		(instances
 			(project "BuzzerPendant"
 				(path "/9cbebcf6-1e53-4c12-85c0-2d43c457d334"
-					(reference "#PWR07")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "BuzzerPendant:+3.3V")
-		(at 162.56 55.88 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom no)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "0c12af28-ba50-4620-abe4-6918c7018c32")
-		(property "Reference" "#PWR04"
-			(at 162.56 59.69 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "+3.3V"
-			(at 162.56 53.34 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 162.56 55.88 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 162.56 55.88 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"+3.3V\""
-			(at 162.56 55.88 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "99b1f22c-b984-4db1-b868-cce67c555f91")
-		)
-		(instances
-			(project "BuzzerPendant"
-				(path "/9cbebcf6-1e53-4c12-85c0-2d43c457d334"
-					(reference "#PWR04")
+					(reference "#PWR7")
 					(unit 1)
 				)
 			)
@@ -4320,7 +4273,7 @@
 	)
 	(symbol
 		(lib_id "BuzzerPendant:R_330R")
-		(at 83.82 127 0)
+		(at 60.96 127 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -4330,8 +4283,8 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "0e07bbf6-2ddb-45d1-bf27-bfe207a4127a")
-		(property "Reference" "R1"
-			(at 86.36 125.7299 0)
+		(property "Reference" "R2"
+			(at 63.5 125.7299 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4342,7 +4295,7 @@
 			)
 		)
 		(property "Value" "330R"
-			(at 86.36 128.2699 0)
+			(at 63.5 128.2699 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4353,7 +4306,7 @@
 			)
 		)
 		(property "Footprint" "BuzzerPendant:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder"
-			(at 82.042 127 90)
+			(at 59.182 127 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4364,7 +4317,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 83.82 127 0)
+			(at 60.96 127 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4375,7 +4328,7 @@
 			)
 		)
 		(property "Description" "Resistor"
-			(at 83.82 127 0)
+			(at 60.96 127 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4394,7 +4347,7 @@
 		(instances
 			(project "BuzzerPendant"
 				(path "/9cbebcf6-1e53-4c12-85c0-2d43c457d334"
-					(reference "R1")
+					(reference "R2")
 					(unit 1)
 				)
 			)
@@ -4402,7 +4355,7 @@
 	)
 	(symbol
 		(lib_id "BuzzerPendant:C_100n")
-		(at 162.56 62.23 0)
+		(at 157.48 60.96 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -4412,7 +4365,7 @@
 		(dnp no)
 		(uuid "0f075a25-35a1-4e4e-b6ff-d3c1b13c4df0")
 		(property "Reference" "C3"
-			(at 165.1 60.96 0)
+			(at 160.02 59.69 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4423,7 +4376,7 @@
 			)
 		)
 		(property "Value" "16V/100n"
-			(at 165.1 63.5 0)
+			(at 160.02 62.23 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4434,7 +4387,7 @@
 			)
 		)
 		(property "Footprint" "BuzzerPendant:C_0603_1608Metric_Pad1.08x0.95mm_HandSolder"
-			(at 163.5252 66.04 0)
+			(at 158.4452 64.77 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4445,7 +4398,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 162.56 62.23 0)
+			(at 157.48 60.96 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4456,7 +4409,7 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
-			(at 162.56 62.23 0)
+			(at 157.48 60.96 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4467,7 +4420,7 @@
 			)
 		)
 		(property "Manufacturer" "TAIYO YUDEN"
-			(at 162.56 62.23 0)
+			(at 157.48 60.96 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4478,7 +4431,7 @@
 			)
 		)
 		(property "Mfr PN" "MCASE168SB5104KTNA01"
-			(at 162.56 62.23 0)
+			(at 157.48 60.96 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4504,163 +4457,8 @@
 		)
 	)
 	(symbol
-		(lib_id "BuzzerPendant:+3.3V")
-		(at 92.71 107.95 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom no)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "121148c3-812b-453d-b04b-448b26507e96")
-		(property "Reference" "#PWR08"
-			(at 92.71 111.76 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "+3.3V"
-			(at 92.71 105.41 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 92.71 107.95 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 92.71 107.95 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"+3.3V\""
-			(at 92.71 107.95 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "8b37c0e6-e3ac-4961-bfe9-44bd4795804b")
-		)
-		(instances
-			(project "BuzzerPendant"
-				(path "/9cbebcf6-1e53-4c12-85c0-2d43c457d334"
-					(reference "#PWR08")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "BuzzerPendant:V_BAT")
-		(at 227.33 118.11 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom no)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "193686ea-953f-4709-a503-b1e596f8847b")
-		(property "Reference" "#PWR012"
-			(at 227.33 121.92 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "V_BAT"
-			(at 227.33 114.3 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 227.33 118.11 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 227.33 118.11 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"+3.3V\""
-			(at 227.33 118.11 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "2faf2ed8-4f4f-4db9-bb88-e6be0392bc93")
-		)
-		(instances
-			(project "BuzzerPendant"
-				(path "/9cbebcf6-1e53-4c12-85c0-2d43c457d334"
-					(reference "#PWR012")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "BuzzerPendant:GND")
-		(at 83.82 149.86 0)
+		(at 60.96 152.4 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -4669,8 +4467,8 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "1d48eda9-fc41-4beb-9c1f-ea20bf7435b4")
-		(property "Reference" "#PWR014"
-			(at 83.82 149.86 0)
+		(property "Reference" "#PWR14"
+			(at 60.96 152.4 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4681,7 +4479,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 83.82 153.67 0)
+			(at 60.96 156.21 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4691,7 +4489,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 83.82 149.86 0)
+			(at 60.96 152.4 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4702,7 +4500,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 83.82 149.86 0)
+			(at 60.96 152.4 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4713,7 +4511,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GNDREF\" , reference supply ground"
-			(at 83.82 149.86 0)
+			(at 60.96 152.4 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4729,49 +4527,48 @@
 		(instances
 			(project "BuzzerPendant"
 				(path "/9cbebcf6-1e53-4c12-85c0-2d43c457d334"
-					(reference "#PWR014")
+					(reference "#PWR14")
 					(unit 1)
 				)
 			)
 		)
 	)
 	(symbol
-		(lib_id "BuzzerPendant:Conn_01x02_Bridge")
-		(at 68.58 33.02 90)
-		(mirror x)
+		(lib_id "BuzzerPendant:R_100k")
+		(at 124.46 66.04 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom no)
+		(in_bom yes)
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced yes)
-		(uuid "31bb6c9b-f304-4faa-ac1b-15921a87813b")
-		(property "Reference" "J1"
-			(at 72.39 33.6549 90)
+		(uuid "216d354f-fe67-430b-90d1-f1026d98ad06")
+		(property "Reference" "R1"
+			(at 127 64.7699 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify right)
+				(justify left)
 			)
 		)
-		(property "Value" "Conn_01x02_Pin"
-			(at 68.58 33.02 0)
-			(hide yes)
+		(property "Value" "100k"
+			(at 127 67.3099 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify left)
 			)
 		)
-		(property "Footprint" "BuzzerPendant:PinHeader_1x02_P2.54mm_Vertical"
-			(at 68.58 33.02 0)
+		(property "Footprint" "BuzzerPendant:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder"
+			(at 122.682 66.04 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4782,7 +4579,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 68.58 33.02 0)
+			(at 124.46 66.04 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4792,8 +4589,30 @@
 				)
 			)
 		)
-		(property "Description" "Generic connector, single row, 01x02, script generated"
-			(at 68.58 33.02 0)
+		(property "Description" "Resistor"
+			(at 124.46 66.04 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "KOA Speer"
+			(at 124.46 66.04 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Mfr PN" "RK73H1HRTTCM80R6F"
+			(at 124.46 66.04 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4804,15 +4623,15 @@
 			)
 		)
 		(pin "1"
-			(uuid "3a92542b-3de6-4e80-bf4f-4d28a5b76f7e")
+			(uuid "7e47858e-3650-436a-8f9c-9ca086246421")
 		)
 		(pin "2"
-			(uuid "12cbbfb8-3e5b-400e-a444-24aba26c7c62")
+			(uuid "f23091b0-3fb8-4040-b211-4ba6bb312dfa")
 		)
 		(instances
 			(project "BuzzerPendant"
 				(path "/9cbebcf6-1e53-4c12-85c0-2d43c457d334"
-					(reference "J1")
+					(reference "R1")
 					(unit 1)
 				)
 			)
@@ -4820,7 +4639,7 @@
 	)
 	(symbol
 		(lib_id "BuzzerPendant:GND")
-		(at 168.91 149.86 0)
+		(at 180.34 152.4 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -4829,8 +4648,8 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "31bcd276-5890-4fa6-8bc9-b9af92f9af3f")
-		(property "Reference" "#PWR015"
-			(at 168.91 149.86 0)
+		(property "Reference" "#PWR15"
+			(at 180.34 152.4 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4841,7 +4660,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 168.91 153.67 0)
+			(at 180.34 156.21 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4851,7 +4670,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 168.91 149.86 0)
+			(at 180.34 152.4 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4862,7 +4681,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 168.91 149.86 0)
+			(at 180.34 152.4 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4873,7 +4692,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GNDREF\" , reference supply ground"
-			(at 168.91 149.86 0)
+			(at 180.34 152.4 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4889,7 +4708,7 @@
 		(instances
 			(project "BuzzerPendant"
 				(path "/9cbebcf6-1e53-4c12-85c0-2d43c457d334"
-					(reference "#PWR015")
+					(reference "#PWR15")
 					(unit 1)
 				)
 			)
@@ -4897,84 +4716,7 @@
 	)
 	(symbol
 		(lib_id "BuzzerPendant:Conn_01x01_Pin")
-		(at 175.26 125.73 180)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom no)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "351f62c9-502c-4115-a888-637e45d2d868")
-		(property "Reference" "J5"
-			(at 177.292 125.73 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "Conn_01x01_Pin"
-			(at 174.625 128.27 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "BuzzerPendant:PinHeader_1x01_P2.54mm_Vertical"
-			(at 175.26 125.73 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 175.26 125.73 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Generic connector, single row, 01x01, script generated"
-			(at 175.26 125.73 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "1285a4a2-4181-4f2a-9676-c96c4ff7382e")
-		)
-		(instances
-			(project "BuzzerPendant"
-				(path "/9cbebcf6-1e53-4c12-85c0-2d43c457d334"
-					(reference "J5")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "BuzzerPendant:Conn_01x01_Pin")
-		(at 43.18 73.66 0)
+		(at 91.44 106.68 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -4984,7 +4726,7 @@
 		(dnp no)
 		(uuid "3e7e716a-3ca2-4368-84f0-d932239ca9b8")
 		(property "Reference" "J3"
-			(at 41.148 73.66 0)
+			(at 89.408 106.68 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4994,7 +4736,7 @@
 			)
 		)
 		(property "Value" "Conn_01x01_Pin"
-			(at 43.815 71.12 0)
+			(at 92.075 104.14 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5005,7 +4747,7 @@
 			)
 		)
 		(property "Footprint" "BuzzerPendant:PinHeader_1x01_P2.54mm_Vertical"
-			(at 43.18 73.66 0)
+			(at 91.44 106.68 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5016,7 +4758,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 43.18 73.66 0)
+			(at 91.44 106.68 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5027,7 +4769,7 @@
 			)
 		)
 		(property "Description" "Generic connector, single row, 01x01, script generated"
-			(at 43.18 73.66 0)
+			(at 91.44 106.68 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5050,39 +4792,41 @@
 		)
 	)
 	(symbol
-		(lib_id "BuzzerPendant:Conn_01x01_Pin")
-		(at 43.18 78.74 0)
+		(lib_id "BuzzerPendant:R_453k")
+		(at 124.46 55.88 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom no)
+		(in_bom yes)
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "4c4b2354-9aeb-4790-8c64-7a80b0e3e08e")
-		(property "Reference" "J4"
-			(at 41.148 78.74 0)
+		(fields_autoplaced yes)
+		(uuid "4b0fd84b-28c5-4531-b898-e021ad6bbbd9")
+		(property "Reference" "R1"
+			(at 127 54.6099 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify left)
 			)
 		)
-		(property "Value" "Conn_01x01_Pin"
-			(at 43.815 76.2 0)
-			(hide yes)
+		(property "Value" "453k"
+			(at 127 57.1499 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify left)
 			)
 		)
-		(property "Footprint" "BuzzerPendant:PinHeader_1x01_P2.54mm_Vertical"
-			(at 43.18 78.74 0)
+		(property "Footprint" "BuzzerPendant:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder"
+			(at 122.682 55.88 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5093,7 +4837,109 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 43.18 78.74 0)
+			(at 124.46 55.88 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 124.46 55.88 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "KOA Speer"
+			(at 124.46 55.88 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Mfr PN" "RK73H1HRTTCM80R6F"
+			(at 124.46 55.88 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "72007e9c-7732-407d-b389-8e618ef1e0ed")
+		)
+		(pin "2"
+			(uuid "abe77169-74b4-4707-806b-d9e636e75d26")
+		)
+		(instances
+			(project "BuzzerPendant"
+				(path "/9cbebcf6-1e53-4c12-85c0-2d43c457d334"
+					(reference "R1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "BuzzerPendant:Conn_01x01_Pin")
+		(at 91.44 111.76 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "4c4b2354-9aeb-4790-8c64-7a80b0e3e08e")
+		(property "Reference" "J4"
+			(at 89.408 111.76 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "Conn_01x01_Pin"
+			(at 92.075 109.22 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "BuzzerPendant:PinHeader_1x01_P2.54mm_Vertical"
+			(at 91.44 111.76 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 91.44 111.76 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5104,7 +4950,7 @@
 			)
 		)
 		(property "Description" "Generic connector, single row, 01x01, script generated"
-			(at 43.18 78.74 0)
+			(at 91.44 111.76 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5128,7 +4974,7 @@
 	)
 	(symbol
 		(lib_id "BuzzerPendant:C_100n")
-		(at 128.27 111.76 0)
+		(at 129.54 114.3 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -5138,7 +4984,7 @@
 		(dnp no)
 		(uuid "4d92f668-bc7e-4e62-830c-3bdabc4e62eb")
 		(property "Reference" "C4"
-			(at 130.81 110.49 0)
+			(at 132.08 113.03 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5149,7 +4995,7 @@
 			)
 		)
 		(property "Value" "16V/100n"
-			(at 130.81 113.03 0)
+			(at 132.08 115.57 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5160,7 +5006,7 @@
 			)
 		)
 		(property "Footprint" "BuzzerPendant:C_0603_1608Metric_Pad1.08x0.95mm_HandSolder"
-			(at 129.2352 115.57 0)
+			(at 130.5052 118.11 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5171,7 +5017,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 128.27 111.76 0)
+			(at 129.54 114.3 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5182,7 +5028,7 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
-			(at 128.27 111.76 0)
+			(at 129.54 114.3 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5193,7 +5039,7 @@
 			)
 		)
 		(property "Manufacturer" "TAIYO YUDEN"
-			(at 128.27 111.76 0)
+			(at 129.54 114.3 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5204,7 +5050,7 @@
 			)
 		)
 		(property "Mfr PN" "MCASE168SB5104KTNA01"
-			(at 128.27 111.76 0)
+			(at 129.54 114.3 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5231,7 +5077,7 @@
 	)
 	(symbol
 		(lib_id "BuzzerPendant:C_10u")
-		(at 144.78 62.23 0)
+		(at 137.16 60.96 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -5241,7 +5087,7 @@
 		(dnp no)
 		(uuid "4dc36436-5caa-47c1-920f-f33d4500a81f")
 		(property "Reference" "C2"
-			(at 147.32 60.96 0)
+			(at 139.7 59.69 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5252,7 +5098,7 @@
 			)
 		)
 		(property "Value" "6.3V/10u"
-			(at 147.32 63.5 0)
+			(at 139.7 62.23 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5263,7 +5109,7 @@
 			)
 		)
 		(property "Footprint" "BuzzerPendant:C_0603_1608Metric_Pad1.08x0.95mm_HandSolder"
-			(at 145.7452 66.04 0)
+			(at 138.1252 64.77 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5274,7 +5120,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 144.78 62.23 0)
+			(at 137.16 60.96 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5285,7 +5131,7 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
-			(at 144.78 62.23 0)
+			(at 137.16 60.96 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5296,7 +5142,7 @@
 			)
 		)
 		(property "Manufacturer" "TAIYO YUDEN"
-			(at 144.78 62.23 0)
+			(at 137.16 60.96 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5307,7 +5153,7 @@
 			)
 		)
 		(property "Mfr PN" "MSASJ168AB5106MTNA01"
-			(at 144.78 62.23 0)
+			(at 137.16 60.96 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5334,7 +5180,7 @@
 	)
 	(symbol
 		(lib_id "BuzzerPendant:BC846")
-		(at 166.37 119.38 0)
+		(at 177.8 127 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -5345,7 +5191,7 @@
 		(fields_autoplaced yes)
 		(uuid "4df2e3c9-7c3d-4762-b6fc-dbf0ade24304")
 		(property "Reference" "Q1"
-			(at 171.45 118.1099 0)
+			(at 182.88 125.7299 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5356,7 +5202,7 @@
 			)
 		)
 		(property "Value" "BC846"
-			(at 171.45 120.6499 0)
+			(at 182.88 128.2699 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5367,7 +5213,7 @@
 			)
 		)
 		(property "Footprint" "BuzzerPendant:SOT-23"
-			(at 171.45 121.285 0)
+			(at 182.88 128.905 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5380,7 +5226,7 @@
 			)
 		)
 		(property "Datasheet" "https://assets.nexperia.com/documents/data-sheet/BC846_SER.pdf"
-			(at 166.37 119.38 0)
+			(at 177.8 127 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5392,7 +5238,7 @@
 			)
 		)
 		(property "Description" "0.1A Ic, 65V Vce, NPN Transistor, SOT-23"
-			(at 166.37 119.38 0)
+			(at 177.8 127 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5403,7 +5249,7 @@
 			)
 		)
 		(property "Manufacturer" "Diotec Semiconductor"
-			(at 166.37 119.38 0)
+			(at 177.8 127 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5414,7 +5260,7 @@
 			)
 		)
 		(property "Mfr PN" "BC846BR13"
-			(at 166.37 119.38 0)
+			(at 177.8 127 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5425,7 +5271,7 @@
 			)
 		)
 		(property "Supplier 1" "Mouser"
-			(at 166.37 119.38 0)
+			(at 177.8 127 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5436,7 +5282,7 @@
 			)
 		)
 		(property "Supplier 1 PN" "637-BC846BR13"
-			(at 166.37 119.38 0)
+			(at 177.8 127 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5447,7 +5293,7 @@
 			)
 		)
 		(property "Supplier 1 unit price [CHF]" "0.081"
-			(at 166.37 119.38 0)
+			(at 177.8 127 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5458,7 +5304,7 @@
 			)
 		)
 		(property "Supplier 2" "Digikey"
-			(at 166.37 119.38 0)
+			(at 177.8 127 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5469,7 +5315,7 @@
 			)
 		)
 		(property "Supplier 2 PN" "4878-BC846BR13-ND"
-			(at 166.37 119.38 0)
+			(at 177.8 127 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5480,7 +5326,7 @@
 			)
 		)
 		(property "Supplier 2 unit price [CHF]" "0.08"
-			(at 166.37 119.38 0)
+			(at 177.8 127 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5510,84 +5356,7 @@
 	)
 	(symbol
 		(lib_id "BuzzerPendant:GND")
-		(at 153.67 67.31 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom no)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "5565ee0b-c8d8-4827-ae66-0d5b3ec3b7c9")
-		(property "Reference" "#PWR06"
-			(at 153.67 67.31 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 153.67 71.12 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 153.67 67.31 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 153.67 67.31 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GNDREF\" , reference supply ground"
-			(at 153.67 67.31 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "5def7bb4-87f8-43ce-90ae-c10214b285bc")
-		)
-		(instances
-			(project "BuzzerPendant"
-				(path "/9cbebcf6-1e53-4c12-85c0-2d43c457d334"
-					(reference "#PWR06")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "BuzzerPendant:GND")
-		(at 153.67 53.34 0)
+		(at 147.32 71.12 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -5596,8 +5365,8 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "5ebf2f8b-3822-40ea-bb40-8205deb98d97")
-		(property "Reference" "#PWR03"
-			(at 153.67 53.34 0)
+		(property "Reference" "#PWR3"
+			(at 147.32 71.12 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5608,7 +5377,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 153.67 57.15 0)
+			(at 147.32 74.93 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5618,7 +5387,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 153.67 53.34 0)
+			(at 147.32 71.12 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5629,7 +5398,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 153.67 53.34 0)
+			(at 147.32 71.12 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5640,7 +5409,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GNDREF\" , reference supply ground"
-			(at 153.67 53.34 0)
+			(at 147.32 71.12 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5656,7 +5425,214 @@
 		(instances
 			(project "BuzzerPendant"
 				(path "/9cbebcf6-1e53-4c12-85c0-2d43c457d334"
-					(reference "#PWR03")
+					(reference "#PWR3")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "BuzzerPendant:R_10k")
+		(at 78.74 50.8 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "614c63dc-c43d-46f4-bd8d-c0ad9e8a9543")
+		(property "Reference" "R1"
+			(at 81.28 49.5299 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "10k"
+			(at 81.28 52.0699 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "BuzzerPendant:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder"
+			(at 76.962 50.8 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 78.74 50.8 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 78.74 50.8 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "KOA Speer"
+			(at 78.74 50.8 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Mfr PN" "RK73H1HRTTCM80R6F"
+			(at 78.74 50.8 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "bfc41a54-c2ed-413b-97a8-6b943d83192d")
+		)
+		(pin "2"
+			(uuid "e611cc80-b5f4-4efa-9700-9e0d911f8747")
+		)
+		(instances
+			(project "BuzzerPendant"
+				(path "/9cbebcf6-1e53-4c12-85c0-2d43c457d334"
+					(reference "R1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "BuzzerPendant:CR2032-Holder")
+		(at 68.58 53.34 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "6621177a-a3dc-4e59-9b0a-441da2209376")
+		(property "Reference" "X1"
+			(at 63.5 48.26 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "Coin cell holder (20mm)"
+			(at 68.58 53.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "BuzzerPendant:BAT_BH-67D-5"
+			(at 68.58 53.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://app.adam-tech.com/products/download/data_sheet/196975/bh-67d-5-data-sheet.pdf"
+			(at 68.58 53.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Battery holder for coin cell CR2032 20mm"
+			(at 68.58 53.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Adam Tech"
+			(at 68.58 53.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Mfr PN" "BH-67D-5"
+			(at 68.58 53.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "4857943a-325e-4b49-bea6-d2eb8e0b79dc")
+		)
+		(pin "2"
+			(uuid "5b7efd7a-afcb-4f36-b343-758a352cd918")
+		)
+		(instances
+			(project "BuzzerPendant"
+				(path "/9cbebcf6-1e53-4c12-85c0-2d43c457d334"
+					(reference "X1")
 					(unit 1)
 				)
 			)
@@ -5664,7 +5640,7 @@
 	)
 	(symbol
 		(lib_id "BuzzerPendant:ATtiny402-SS")
-		(at 118.11 127 0)
+		(at 119.38 129.54 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -5674,7 +5650,7 @@
 		(dnp no)
 		(uuid "6c66f43e-7255-4392-82da-fa618b4deb13")
 		(property "Reference" "U2"
-			(at 106.68 119.38 0)
+			(at 97.6448 123.0561 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5684,7 +5660,7 @@
 			)
 		)
 		(property "Value" "ATtiny402-SS"
-			(at 124.46 134.62 0)
+			(at 135.7613 122.9533 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5694,7 +5670,7 @@
 			)
 		)
 		(property "Footprint" "BuzzerPendant:SOIC-8_3.9x4.9mm_P1.27mm"
-			(at 118.11 127 0)
+			(at 119.38 129.54 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5705,8 +5681,8 @@
 				)
 			)
 		)
-		(property "Datasheet" "http://ww1.microchip.com/downloads/en/DeviceDoc/ATtiny202-402-AVR-MCU-with-Core-Independent-Peripherals_and-picoPower-40001969A.pdf"
-			(at 118.11 127 0)
+		(property "Datasheet" "https://ww1.microchip.com/downloads/aemDocuments/documents/MCU08/ProductDocuments/DataSheets/ATtiny202-04-402-04-06-Auto-DataSheet-DS40002159A.pdf"
+			(at 119.38 129.54 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5717,7 +5693,29 @@
 			)
 		)
 		(property "Description" "20MHz, 4kB Flash, 256B SRAM, 128B EEPROM, SOIC-8"
-			(at 118.11 127 0)
+			(at 119.38 129.54 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Microchip"
+			(at 119.38 129.54 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Mfr PN" "ATTINY402-SSN"
+			(at 119.38 129.54 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5762,7 +5760,7 @@
 	)
 	(symbol
 		(lib_id "BuzzerPendant:+3.3V")
-		(at 128.27 107.95 0)
+		(at 180.34 116.84 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -5770,9 +5768,9 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "700303f3-5f34-4788-b4b3-cb2a5ddd3e0a")
-		(property "Reference" "#PWR09"
-			(at 128.27 111.76 0)
+		(uuid "6d8b1eca-f8e1-4fcb-874e-ef18a2fb901d")
+		(property "Reference" "#PWR10"
+			(at 180.34 120.65 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5783,7 +5781,7 @@
 			)
 		)
 		(property "Value" "+3.3V"
-			(at 128.27 105.41 0)
+			(at 180.3828 113.1155 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5793,7 +5791,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 128.27 107.95 0)
+			(at 180.34 116.84 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5804,7 +5802,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 128.27 107.95 0)
+			(at 180.34 116.84 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5815,7 +5813,84 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"+3.3V\""
-			(at 128.27 107.95 0)
+			(at 180.34 116.84 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "1bd21a2a-bfd3-43d3-801b-3fe33c8d1611")
+		)
+		(instances
+			(project "BuzzerPendant"
+				(path "/9cbebcf6-1e53-4c12-85c0-2d43c457d334"
+					(reference "#PWR10")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "BuzzerPendant:+3.3V")
+		(at 129.54 106.68 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "700303f3-5f34-4788-b4b3-cb2a5ddd3e0a")
+		(property "Reference" "#PWR9"
+			(at 129.54 110.49 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+3.3V"
+			(at 129.5828 102.9555 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 129.54 106.68 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 129.54 106.68 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+3.3V\""
+			(at 129.54 106.68 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5831,93 +5906,15 @@
 		(instances
 			(project "BuzzerPendant"
 				(path "/9cbebcf6-1e53-4c12-85c0-2d43c457d334"
-					(reference "#PWR09")
+					(reference "#PWR9")
 					(unit 1)
 				)
 			)
 		)
 	)
 	(symbol
-		(lib_id "BuzzerPendant:GND")
-		(at 227.33 135.89 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom no)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "7268f94d-249f-491d-8705-cbe1acbd813d")
-		(property "Reference" "#PWR013"
-			(at 227.33 135.89 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 227.33 139.7 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 227.33 135.89 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 227.33 135.89 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GNDREF\" , reference supply ground"
-			(at 227.33 135.89 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "72cbcdca-6e2b-41c4-b311-489b1d41557f")
-		)
-		(instances
-			(project "BuzzerPendant"
-				(path "/9cbebcf6-1e53-4c12-85c0-2d43c457d334"
-					(reference "#PWR013")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "BuzzerPendant:XCL206B333")
-		(at 116.84 53.34 0)
-		(mirror y)
+		(lib_id "BuzzerPendant:TPS61023")
+		(at 106.68 50.8 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -5927,7 +5924,7 @@
 		(dnp no)
 		(uuid "832dfb94-3882-4c88-a4ff-d01f7571c90e")
 		(property "Reference" "U1"
-			(at 107.696 45.72 0)
+			(at 96.4106 44.4871 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5937,8 +5934,8 @@
 				(justify left)
 			)
 		)
-		(property "Value" "XCL206B333CR-G"
-			(at 138.938 60.96 0)
+		(property "Value" "TPS61023"
+			(at 107.3832 44.3638 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5948,8 +5945,8 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "BuzzerPendant:CL-2025-02"
-			(at 132.334 54.356 0)
+		(property "Footprint" "BuzzerPendant:SOT-563"
+			(at 91.186 51.816 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5961,8 +5958,8 @@
 				(justify left)
 			)
 		)
-		(property "Datasheet" "https://product.torexsemi.com/system/files/series/xcl206.pdf"
-			(at 116.84 54.356 0)
+		(property "Datasheet" "https://www.ti.com/lit/ds/symlink/tps61023.pdf"
+			(at 106.68 51.816 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5972,8 +5969,30 @@
 				)
 			)
 		)
-		(property "Description" "Synchronous Step-Down regulator, fixed Output 0.8V~4.0V / 600mA, PWM/PFM auto. switching control, CL-2025-2"
-			(at 116.84 54.61 0)
+		(property "Description" "3.7-A Boost Converter with 0.5-V Ultra-low Input Voltage, fixed Output 2.2V~5.0V, PWM/PFM auto. switching control, SOT-563"
+			(at 106.68 52.07 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Texas Instruments"
+			(at 106.68 50.8 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Mfr PN" "TPS61023DRLR"
+			(at 106.68 50.8 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6001,15 +6020,6 @@
 		(pin "6"
 			(uuid "c51cf0a7-7d1f-42a0-ab3b-f0246e8c49ce")
 		)
-		(pin "7"
-			(uuid "c5c8b903-7492-4329-9ac9-86647f7b007f")
-		)
-		(pin "9"
-			(uuid "5bd6c424-b50e-4837-bdfa-bae996614f58")
-		)
-		(pin "8"
-			(uuid "ab43691d-c106-438d-9393-98f6e6187a29")
-		)
 		(instances
 			(project "BuzzerPendant"
 				(path "/9cbebcf6-1e53-4c12-85c0-2d43c457d334"
@@ -6021,7 +6031,7 @@
 	)
 	(symbol
 		(lib_id "BuzzerPendant:GND")
-		(at 128.27 115.57 0)
+		(at 129.54 116.84 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -6030,8 +6040,8 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "8ad4f0eb-86c5-4e28-9f53-808abcabce73")
-		(property "Reference" "#PWR011"
-			(at 128.27 115.57 0)
+		(property "Reference" "#PWR11"
+			(at 129.54 116.84 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6042,7 +6052,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 128.27 119.38 0)
+			(at 129.54 120.65 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6052,7 +6062,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 128.27 115.57 0)
+			(at 129.54 116.84 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6063,7 +6073,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 128.27 115.57 0)
+			(at 129.54 116.84 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6074,7 +6084,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GNDREF\" , reference supply ground"
-			(at 128.27 115.57 0)
+			(at 129.54 116.84 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6090,7 +6100,7 @@
 		(instances
 			(project "BuzzerPendant"
 				(path "/9cbebcf6-1e53-4c12-85c0-2d43c457d334"
-					(reference "#PWR011")
+					(reference "#PWR11")
 					(unit 1)
 				)
 			)
@@ -6098,7 +6108,7 @@
 	)
 	(symbol
 		(lib_id "BuzzerPendant:R_80R")
-		(at 168.91 130.81 0)
+		(at 180.34 142.24 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -6108,8 +6118,8 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "8cf8ad3e-791c-423e-857b-4839007196f6")
-		(property "Reference" "R2"
-			(at 171.45 129.5399 0)
+		(property "Reference" "R3"
+			(at 182.88 140.9699 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6120,7 +6130,7 @@
 			)
 		)
 		(property "Value" "80R"
-			(at 171.45 132.0799 0)
+			(at 182.88 143.5099 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6131,7 +6141,7 @@
 			)
 		)
 		(property "Footprint" "BuzzerPendant:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder"
-			(at 167.132 130.81 0)
+			(at 178.562 142.24 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6142,7 +6152,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 168.91 130.81 0)
+			(at 180.34 142.24 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6153,7 +6163,7 @@
 			)
 		)
 		(property "Description" "Resistor"
-			(at 168.91 130.81 0)
+			(at 180.34 142.24 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6164,7 +6174,7 @@
 			)
 		)
 		(property "Manufacturer" "KOA Speer"
-			(at 168.91 130.81 0)
+			(at 180.34 142.24 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6175,7 +6185,7 @@
 			)
 		)
 		(property "Mfr PN" "RK73H1HRTTCM80R6F"
-			(at 168.91 130.81 0)
+			(at 180.34 142.24 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6194,15 +6204,15 @@
 		(instances
 			(project "BuzzerPendant"
 				(path "/9cbebcf6-1e53-4c12-85c0-2d43c457d334"
-					(reference "R2")
+					(reference "R3")
 					(unit 1)
 				)
 			)
 		)
 	)
 	(symbol
-		(lib_id "BuzzerPendant:Conn_02x04_Odd_Even")
-		(at 226.06 125.73 0)
+		(lib_id "BuzzerPendant:GND")
+		(at 124.46 71.12 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -6210,19 +6220,9 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "92ee421a-e401-41ad-b624-bbbf2bbce107")
-		(property "Reference" "J6"
-			(at 227.33 120.65 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "Conn_02x04_Odd_Even"
-			(at 227.33 119.38 0)
+		(uuid "94a41877-e254-4d98-823a-571d0059558c")
+		(property "Reference" "#PWR17"
+			(at 124.46 71.12 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6232,8 +6232,18 @@
 				)
 			)
 		)
-		(property "Footprint" "BuzzerPendant:PinHeader_2x04_P2.54mm_Vertical"
-			(at 226.06 125.73 0)
+		(property "Value" "GND"
+			(at 124.46 74.93 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 124.46 71.12 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6244,7 +6254,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 226.06 125.73 0)
+			(at 124.46 71.12 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6254,8 +6264,8 @@
 				)
 			)
 		)
-		(property "Description" "Generic connector, double row, 02x04, odd/even pin numbering scheme (row 1 odd numbers, row 2 even numbers), script generated (kicad-library-utils/schlib/autogen/connector/)"
-			(at 226.06 125.73 0)
+		(property "Description" "Power symbol creates a global label with name \"GNDREF\" , reference supply ground"
+			(at 124.46 71.12 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6266,33 +6276,12 @@
 			)
 		)
 		(pin "1"
-			(uuid "78840505-658a-406f-863f-698a821175ad")
-		)
-		(pin "6"
-			(uuid "42e9f058-d31d-4aba-ba10-1f829969addd")
-		)
-		(pin "7"
-			(uuid "afa88be5-f0cb-423a-bbdb-850ef8306a97")
-		)
-		(pin "4"
-			(uuid "3bce3970-a0a1-4665-9cbd-ef225826e00b")
-		)
-		(pin "5"
-			(uuid "3270c52e-6adf-4e4b-a8bc-d1e2d33d25bf")
-		)
-		(pin "3"
-			(uuid "6ff69b80-6a9a-4dcd-9e13-55d7b9aaa5b7")
-		)
-		(pin "2"
-			(uuid "ea3435bc-91b1-48a5-9546-a9213ac1e970")
-		)
-		(pin "8"
-			(uuid "642b7202-acd1-4b55-ad3d-6c978a53c3a2")
+			(uuid "6f7cf50e-4a8a-4269-8523-1bc78d25d2be")
 		)
 		(instances
 			(project "BuzzerPendant"
 				(path "/9cbebcf6-1e53-4c12-85c0-2d43c457d334"
-					(reference "J6")
+					(reference "#PWR17")
 					(unit 1)
 				)
 			)
@@ -6300,7 +6289,7 @@
 	)
 	(symbol
 		(lib_id "BuzzerPendant:V_BAT")
-		(at 92.71 36.83 0)
+		(at 86.36 38.1 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -6308,10 +6297,9 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "9d4d8c0a-35b9-4064-9b77-7cc80bffaef2")
-		(property "Reference" "#PWR01"
-			(at 92.71 40.64 0)
+		(property "Reference" "#PWR1"
+			(at 86.36 41.91 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6322,7 +6310,7 @@
 			)
 		)
 		(property "Value" "V_BAT"
-			(at 92.71 33.02 0)
+			(at 86.36 34.5311 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6332,7 +6320,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 92.71 36.83 0)
+			(at 86.36 38.1 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6343,7 +6331,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 92.71 36.83 0)
+			(at 86.36 38.1 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6354,7 +6342,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"+3.3V\""
-			(at 92.71 36.83 0)
+			(at 86.36 38.1 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6370,7 +6358,7 @@
 		(instances
 			(project "BuzzerPendant"
 				(path "/9cbebcf6-1e53-4c12-85c0-2d43c457d334"
-					(reference "#PWR01")
+					(reference "#PWR1")
 					(unit 1)
 				)
 			)
@@ -6378,7 +6366,7 @@
 	)
 	(symbol
 		(lib_id "BuzzerPendant:GND")
-		(at 50.8 43.18 0)
+		(at 68.58 71.12 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -6387,8 +6375,8 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "a327c558-a9a7-4e37-9760-b8860f997e33")
-		(property "Reference" "#PWR02"
-			(at 50.8 43.18 0)
+		(property "Reference" "#PWR2"
+			(at 68.58 71.12 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6399,7 +6387,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 50.8 46.99 0)
+			(at 68.58 74.93 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6409,7 +6397,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 50.8 43.18 0)
+			(at 68.58 71.12 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6420,7 +6408,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 50.8 43.18 0)
+			(at 68.58 71.12 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6431,7 +6419,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GNDREF\" , reference supply ground"
-			(at 50.8 43.18 0)
+			(at 68.58 71.12 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6447,7 +6435,7 @@
 		(instances
 			(project "BuzzerPendant"
 				(path "/9cbebcf6-1e53-4c12-85c0-2d43c457d334"
-					(reference "#PWR02")
+					(reference "#PWR2")
 					(unit 1)
 				)
 			)
@@ -6455,7 +6443,7 @@
 	)
 	(symbol
 		(lib_id "BuzzerPendant:TS09-63-25-R-260-SMT-TR")
-		(at 83.82 140.97 90)
+		(at 60.96 144.78 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -6465,7 +6453,7 @@
 		(dnp no)
 		(uuid "a44bf6b7-e867-4b63-a327-108e56cd92e8")
 		(property "Reference" "SW1"
-			(at 85.09 140.97 90)
+			(at 62.23 144.78 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6476,7 +6464,7 @@
 			)
 		)
 		(property "Value" "TS09-63-25-R-260-SMT-TR"
-			(at 85.09 142.2399 90)
+			(at 62.23 146.0499 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6488,7 +6476,7 @@
 			)
 		)
 		(property "Footprint" "BuzzerPendant:TS09-63-25-R-160-SMT-TR"
-			(at 83.82 140.97 0)
+			(at 60.96 144.78 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6498,8 +6486,8 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
-			(at 83.82 140.97 0)
+		(property "Datasheet" "https://www.sameskydevices.com/product/resource/ts09.pdf"
+			(at 60.96 144.78 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6510,7 +6498,29 @@
 			)
 		)
 		(property "Description" "1x DIP Switch, Single Pole Single Throw (SPST) switch, small symbol"
-			(at 83.82 140.97 0)
+			(at 60.96 144.78 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Same Sky"
+			(at 60.96 144.78 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Mfr PN" "TS09-63-25-R-260-SMT-TR"
+			(at 60.96 144.78 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6536,8 +6546,8 @@
 		)
 	)
 	(symbol
-		(lib_id "BuzzerPendant:C_4.7u")
-		(at 88.9 62.23 0)
+		(lib_id "BuzzerPendant:GND")
+		(at 86.36 71.12 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -6545,31 +6555,30 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "a9ee1ceb-b032-49ba-81c6-bdd55570efce")
-		(property "Reference" "C1"
-			(at 83.82 60.96 0)
+		(uuid "a483d583-94d7-4fb1-9ac3-a7c7dc7e3f57")
+		(property "Reference" "#PWR16"
+			(at 86.36 71.12 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
 			)
 		)
-		(property "Value" "10V/4.7u"
-			(at 77.216 63.5 0)
+		(property "Value" "GND"
+			(at 86.36 74.93 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
 			)
 		)
-		(property "Footprint" "BuzzerPendant:C_0603_1608Metric_Pad1.08x0.95mm_HandSolder"
-			(at 89.8652 66.04 0)
+		(property "Footprint" ""
+			(at 86.36 71.12 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6580,7 +6589,85 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 88.9 62.23 0)
+			(at 86.36 71.12 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GNDREF\" , reference supply ground"
+			(at 86.36 71.12 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "dc23cfe3-81cc-4493-96e0-ffbe2ce35a5d")
+		)
+		(instances
+			(project "BuzzerPendant"
+				(path "/9cbebcf6-1e53-4c12-85c0-2d43c457d334"
+					(reference "#PWR16")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "BuzzerPendant:C_4.7u")
+		(at 86.36 60.96 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "a9ee1ceb-b032-49ba-81c6-bdd55570efce")
+		(property "Reference" "C1"
+			(at 81.28 59.69 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "10V/4.7u"
+			(at 74.676 62.23 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "BuzzerPendant:C_0603_1608Metric_Pad1.08x0.95mm_HandSolder"
+			(at 87.3252 64.77 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 86.36 60.96 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6591,7 +6678,7 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
-			(at 88.9 62.23 0)
+			(at 86.36 60.96 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6602,7 +6689,7 @@
 			)
 		)
 		(property "Manufacturer" "TAIYO YUDEN"
-			(at 88.9 62.23 0)
+			(at 86.36 60.96 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6613,7 +6700,7 @@
 			)
 		)
 		(property "Mfr PN" "MSASL168SB5475MTNA01"
-			(at 88.9 62.23 0)
+			(at 86.36 60.96 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6640,7 +6727,7 @@
 	)
 	(symbol
 		(lib_id "BuzzerPendant:LED")
-		(at 168.91 142.24 90)
+		(at 180.34 149.86 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -6651,7 +6738,7 @@
 		(fields_autoplaced yes)
 		(uuid "bb4a9b06-2dfb-474c-98c2-7071a996c836")
 		(property "Reference" "D1"
-			(at 172.72 142.5574 90)
+			(at 180.0226 153.67 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6663,7 +6750,7 @@
 			)
 		)
 		(property "Value" "LED"
-			(at 172.72 145.0974 90)
+			(at 177.4826 153.67 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6675,7 +6762,7 @@
 			)
 		)
 		(property "Footprint" "BuzzerPendant:LED_0603_1608Metric"
-			(at 168.91 142.24 0)
+			(at 180.34 149.86 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6686,7 +6773,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 168.91 142.24 0)
+			(at 180.34 149.86 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6697,7 +6784,7 @@
 			)
 		)
 		(property "Description" "Light emitting diode, Colorless lens"
-			(at 168.91 142.24 0)
+			(at 180.34 149.86 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6708,7 +6795,7 @@
 			)
 		)
 		(property "Sim.Pins" "1=K 2=A"
-			(at 168.91 142.24 0)
+			(at 180.34 149.86 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6719,7 +6806,7 @@
 			)
 		)
 		(property "Manufacturer" "Broadcom"
-			(at 168.91 142.24 0)
+			(at 180.34 149.86 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6730,7 +6817,7 @@
 			)
 		)
 		(property "Mfr PN" " ASCKCR00-BU5V5020402"
-			(at 168.91 142.24 0)
+			(at 180.34 149.86 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6757,7 +6844,7 @@
 	)
 	(symbol
 		(lib_id "BuzzerPendant:+3.3V")
-		(at 168.91 107.95 0)
+		(at 137.16 48.26 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -6765,9 +6852,9 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "bc190393-09dd-4dfc-aede-bc3ad35ba018")
-		(property "Reference" "#PWR010"
-			(at 168.91 111.76 0)
+		(uuid "c00e423c-f3d1-42dc-b0f5-6a105dcd485e")
+		(property "Reference" "#PWR18"
+			(at 137.16 52.07 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6778,7 +6865,7 @@
 			)
 		)
 		(property "Value" "+3.3V"
-			(at 168.91 105.41 0)
+			(at 137.2028 44.5355 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6788,7 +6875,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 168.91 107.95 0)
+			(at 137.16 48.26 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6799,7 +6886,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 168.91 107.95 0)
+			(at 137.16 48.26 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6810,7 +6897,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"+3.3V\""
-			(at 168.91 107.95 0)
+			(at 137.16 48.26 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6821,12 +6908,114 @@
 			)
 		)
 		(pin "1"
-			(uuid "b949bdf4-2926-4a85-86bb-c484ab3536b2")
+			(uuid "3cdafda1-a394-4e2f-bd46-b93fc31f5b86")
 		)
 		(instances
 			(project "BuzzerPendant"
 				(path "/9cbebcf6-1e53-4c12-85c0-2d43c457d334"
-					(reference "#PWR010")
+					(reference "#PWR18")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "BuzzerPendant:L_1uH")
+		(at 106.68 40.64 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "c180434d-5013-48f3-974d-bc2314eb0321")
+		(property "Reference" "L1"
+			(at 106.68 35.56 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "1uH"
+			(at 106.68 38.1 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "BuzzerPendant:WE-PMCI_1008"
+			(at 110.49 39.6748 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.we-online.com/components/products/datasheet/74479288210.pdf"
+			(at 106.68 40.64 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Inductor"
+			(at 106.68 40.64 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Würth Elektronik"
+			(at 106.68 40.64 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Mfr PN" "74479288210"
+			(at 106.68 40.64 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "69fbd67a-7065-48c9-a573-dc0f65c50d7f")
+		)
+		(pin "1"
+			(uuid "577e9093-5d80-487d-b33f-d08a143e5703")
+		)
+		(instances
+			(project "BuzzerPendant"
+				(path "/9cbebcf6-1e53-4c12-85c0-2d43c457d334"
+					(reference "L1")
 					(unit 1)
 				)
 			)
@@ -6834,7 +7023,7 @@
 	)
 	(symbol
 		(lib_id "BuzzerPendant:GND")
-		(at 101.6 67.31 0)
+		(at 106.68 71.12 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -6843,8 +7032,8 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "cd58c4bc-8afa-481a-a0de-7a8bbeee06ac")
-		(property "Reference" "#PWR05"
-			(at 101.6 67.31 0)
+		(property "Reference" "#PWR5"
+			(at 106.68 71.12 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6855,7 +7044,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 101.6 71.12 0)
+			(at 106.68 74.93 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6865,7 +7054,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 101.6 67.31 0)
+			(at 106.68 71.12 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6876,7 +7065,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 101.6 67.31 0)
+			(at 106.68 71.12 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6887,7 +7076,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GNDREF\" , reference supply ground"
-			(at 101.6 67.31 0)
+			(at 106.68 71.12 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6903,15 +7092,15 @@
 		(instances
 			(project "BuzzerPendant"
 				(path "/9cbebcf6-1e53-4c12-85c0-2d43c457d334"
-					(reference "#PWR05")
+					(reference "#PWR5")
 					(unit 1)
 				)
 			)
 		)
 	)
 	(symbol
-		(lib_id "BuzzerPendant:Conn_01x02_Bridge")
-		(at 43.18 38.1 0)
+		(lib_id "BuzzerPendant:+3.3V")
+		(at 60.96 116.84 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -6919,20 +7108,9 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "e51752d0-1db5-48b4-bd70-a180efbdea10")
-		(property "Reference" "J2"
-			(at 41.91 39.3701 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Value" "Conn_01x02_Pin"
-			(at 43.18 38.1 0)
+		(uuid "edeefdde-5963-4b7b-90be-cc5a9d8dea45")
+		(property "Reference" "#PWR20"
+			(at 60.96 120.65 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6942,8 +7120,18 @@
 				)
 			)
 		)
-		(property "Footprint" "BuzzerPendant:PinHeader_1x02_P2.54mm_Vertical"
-			(at 43.18 38.1 0)
+		(property "Value" "+3.3V"
+			(at 61.0028 113.1155 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 60.96 116.84 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6954,7 +7142,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 43.18 38.1 0)
+			(at 60.96 116.84 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6964,8 +7152,8 @@
 				)
 			)
 		)
-		(property "Description" "Generic connector, single row, 01x02, script generated"
-			(at 43.18 38.1 0)
+		(property "Description" "Power symbol creates a global label with name \"+3.3V\""
+			(at 60.96 116.84 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6976,15 +7164,12 @@
 			)
 		)
 		(pin "1"
-			(uuid "a97b1df5-cd26-4367-95eb-cd9428bf202f")
-		)
-		(pin "2"
-			(uuid "e14a7152-a5d2-4526-a380-cbb3ea882e31")
+			(uuid "f0313c78-2797-457c-b663-bc073835d215")
 		)
 		(instances
 			(project "BuzzerPendant"
 				(path "/9cbebcf6-1e53-4c12-85c0-2d43c457d334"
-					(reference "J2")
+					(reference "#PWR20")
 					(unit 1)
 				)
 			)
