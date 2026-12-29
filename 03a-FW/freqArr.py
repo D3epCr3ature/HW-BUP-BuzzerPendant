@@ -18,8 +18,10 @@ from pathlib import Path
 
 # Global that allow to output the string either through STDOUT or into a file
 write_in_file       = True
+# Guard directive name
+guard_directive = "__SOLFEGE_H__"
 # Global to define the timer frequency's define
-tmr_freq_define_name = "PWM_TMR_FREQ"
+tmr_freq_define_name = "F_SOUND_TMR"
 
 # Function that determine whether the output is in STDOUT or a file
 def print_fn(f, string):
@@ -58,6 +60,10 @@ def main(args=None) -> str:
         print_fn(f, ' *         - D3_SHARP\n *\n')
         print_fn(f, ' * Author: freqArr.py\n */\n\n')
 
+        # Guard directive
+        print_fn(f, '#ifndef   %s\n' % guard_directive)
+        print_fn(f, '#define   %s\n\n' % guard_directive)
+
         # #ifdef directive
         print_fn(f, '#if defined(%s)\n\n' % tmr_freq_define_name)
 
@@ -95,6 +101,7 @@ def main(args=None) -> str:
         print_fn(f, '\n#error "%s not defined!"\n' % tmr_freq_define_name)
         print_fn(f, '\n#endif /* %s */\n' % tmr_freq_define_name)
 
+        print_fn(f, '\n#endif /* %s */\n' % guard_directive)
         if write_in_file:
                 f.close()
 
